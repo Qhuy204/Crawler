@@ -1,0 +1,2934 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 357,
+      "code": "KHA",
+      "name": "Đại Học Kinh Tế Quốc Dân",
+      "alias": "dai-hoc-kinh-te-quoc-dan"
+    },
+    {
+      "id": 302,
+      "code": "BKA",
+      "name": "Đại Học Bách Khoa Hà Nội",
+      "alias": "dai-hoc-bach-khoa-ha-noi"
+    },
+    {
+      "id": 258,
+      "code": "HTC",
+      "name": "Học Viện Tài chính",
+      "alias": "hoc-vien-tai-chinh"
+    },
+    {
+      "id": 247,
+      "code": "NHH",
+      "name": "Học Viện Ngân Hàng",
+      "alias": "hoc-vien-ngan-hang"
+    },
+    {
+      "id": 382,
+      "code": "NTH",
+      "name": "Trường Đại học Ngoại thương",
+      "alias": "dai-hoc-ngoai-thuong-co-so-phia-bac"
+    },
+    {
+      "id": 300,
+      "code": "QSB",
+      "name": "Trường Đại Học Bách Khoa HCM",
+      "alias": "dai-hoc-bach-khoa-hcm"
+    },
+    {
+      "id": 448,
+      "code": "YHB",
+      "name": "Trường Đại Học Y Hà Nội",
+      "alias": "dai-hoc-y-ha-noi"
+    },
+    {
+      "id": 227,
+      "code": "BVH",
+      "name": "Học Viện Công Nghệ Bưu Chính Viễn Thông",
+      "alias": "hoc-vien-cong-nghe-buu-chinh-vien-thong-phia-bac"
+    },
+    {
+      "id": 411,
+      "code": "SPH",
+      "name": "Trường Đại Học Sư Phạm Hà Nội",
+      "alias": "dai-hoc-su-pham-ha-noi"
+    },
+    {
+      "id": 426,
+      "code": "TMU",
+      "name": "Trường Đại Học Thương Mại",
+      "alias": "dai-hoc-thuong-mai"
+    },
+    {
+      "id": 420,
+      "code": "SPS",
+      "name": "Trường Đại Học Sư Phạm TPHCM",
+      "alias": "dai-hoc-su-pham-tphcm"
+    },
+    {
+      "id": 447,
+      "code": "YDS",
+      "name": "Đại Học Y Dược TPHCM",
+      "alias": "dai-hoc-y-duoc-tphcm"
+    },
+    {
+      "id": 311,
+      "code": "QHI",
+      "name": "Trường Đại Học Công Nghệ – Đại Học Quốc Gia Hà Nội",
+      "alias": "dai-hoc-cong-nghe-dai-hoc-quoc-gia-ha-noi"
+    },
+    {
+      "id": 126,
+      "code": "HNM",
+      "name": "Trường Đại học Thủ Đô Hà Nội",
+      "alias": "dai-hoc-thu-do-ha-noi"
+    },
+    {
+      "id": 330,
+      "code": "GHA",
+      "name": "Trường Đại Học Giao Thông Vận Tải",
+      "alias": "dai-hoc-giao-thong-van-tai-co-so-phia-bac"
+    },
+    {
+      "id": 451,
+      "code": "YTB",
+      "name": "Trường Đại Học Y Dược Thái Bình",
+      "alias": "dai-hoc-y-duoc-thai-binh"
+    },
+    {
+      "id": 245,
+      "code": "KMA",
+      "name": "Học Viện Kỹ Thuật Mật Mã",
+      "alias": "hoc-vien-ky-thuat-mat-ma"
+    },
+    {
+      "id": 308,
+      "code": "DCN",
+      "name": "Trường Đại Học Công Nghiệp Hà Nội",
+      "alias": "dai-hoc-cong-nghiep-ha-noi"
+    },
+    {
+      "id": 449,
+      "code": "YPB",
+      "name": "Trường Đại Học Y Dược Hải Phòng",
+      "alias": "dai-hoc-y-duoc-hai-phong"
+    },
+    {
+      "id": 310,
+      "code": "IUH",
+      "name": "Trường Đại Học Công Nghiệp TPHCM",
+      "alias": "dai-hoc-cong-nghiep-tphcm"
+    },
+    {
+      "id": 556,
+      "code": "HPN",
+      "name": "Học Viện Phụ Nữ Việt Nam",
+      "alias": "hoc-vien-phu-nu-viet-nam"
+    },
+    {
+      "id": 328,
+      "code": "DKH",
+      "name": "Trường Đại Học Dược Hà Nội",
+      "alias": "dai-hoc-duoc-ha-noi"
+    },
+    {
+      "id": 221,
+      "code": "ANH",
+      "name": "Học Viện An Ninh Nhân Dân",
+      "alias": "hoc-vien-an-ninh-nhan-dan"
+    },
+    {
+      "id": 365,
+      "code": "DKY",
+      "name": "Trường Đại Học Kỹ Thuật Y Tế Hải Dương",
+      "alias": "dai-hoc-ky-thuat-y-te-hai-duong"
+    },
+    {
+      "id": 332,
+      "code": "GTS",
+      "name": "Trường Đại Học Giao Thông Vận Tải TPHCM",
+      "alias": "dai-hoc-giao-thong-van-tai-tphcm"
+    },
+    {
+      "id": 259,
+      "code": "HYD",
+      "name": "Học Viện Y Dược Học Cổ Truyền Việt Nam",
+      "alias": "hoc-vien-y-duoc-hoc-co-truyen-viet-nam"
+    },
+    {
+      "id": 229,
+      "code": "CSH",
+      "name": "Học Viện Cảnh Sát Nhân Dân",
+      "alias": "hoc-vien-canh-sat-nhan-dan"
+    },
+    {
+      "id": 356,
+      "code": "DKK",
+      "name": "Trường Đại Học Kinh Tế Kỹ Thuật Công Nghiệp",
+      "alias": "dai-hoc-kinh-te-ky-thuat-cong-nghiep"
+    },
+    {
+      "id": 475,
+      "code": "DCT",
+      "name": "Trường Đại Học Công Thương TPHCM",
+      "alias": "dai-hoc-cong-thuong-tphcm"
+    },
+    {
+      "id": 280,
+      "code": "LAH",
+      "name": "Trường Sĩ Quan Lục Quân 1 - Đại học Trần Quốc Tuấn",
+      "alias": "truong-si-quan-luc-quan-1-dai-hoc-tran-quoc-tuan"
+    },
+    {
+      "id": 234,
+      "code": "HQH",
+      "name": "Học Viện Hải Quân",
+      "alias": "hoc-vien-hai-quan"
+    },
+    {
+      "id": 230,
+      "code": "HHK",
+      "name": "Học Viện Hàng không Việt Nam",
+      "alias": "hoc-vien-hang-khong-viet-nam"
+    },
+    {
+      "id": 423,
+      "code": "PKA",
+      "name": "Trường Đại Học Phenikaa",
+      "alias": "dai-hoc-phenikaa"
+    },
+    {
+      "id": 252,
+      "code": "PKH",
+      "name": "Học Viện Phòng Không – Không Quân",
+      "alias": "hoc-vien-phong-khong-khong-quan"
+    },
+    {
+      "id": 317,
+      "code": "CSS",
+      "name": "Trường Đại Học Cảnh Sát Nhân Dân",
+      "alias": "dai-hoc-canh-sat-nhan-dan"
+    },
+    {
+      "id": 290,
+      "code": "TTH",
+      "name": "Trường Sĩ Quan Thông Tin - Hệ Quân sự - Đại Học Thông Tin Liên Lạc",
+      "alias": "truong-si-quan-thong-tin-he-quan-su-dai-hoc-thong-tin-lien-lac"
+    },
+    {
+      "id": 336,
+      "code": "NHF",
+      "name": "Trường Đại Học Hà Nội",
+      "alias": "dai-hoc-ha-noi"
+    },
+    {
+      "id": 241,
+      "code": "KQH",
+      "name": "Học Viện Kỹ Thuật Quân Sự - Hệ Quân sự",
+      "alias": "hoc-vien-ky-thuat-quan-su-he-quan-su"
+    },
+    {
+      "id": 452,
+      "code": "YTC",
+      "name": "Trường Đại Học Y Tế Công Cộng",
+      "alias": "dai-hoc-y-te-cong-cong"
+    },
+    {
+      "id": 246,
+      "code": "HQT",
+      "name": "Học Viện Ngoại Giao",
+      "alias": "hoc-vien-ngoai-giao"
+    },
+    {
+      "id": 298,
+      "code": "ANS",
+      "name": "Trường Đại Học An Ninh Nhân Dân",
+      "alias": "dai-hoc-an-ninh-nhan-dan"
+    },
+    {
+      "id": 446,
+      "code": "YCT",
+      "name": "Trường Đại Học Y Dược Cần Thơ",
+      "alias": "dai-hoc-y-duoc-can-tho"
+    },
+    {
+      "id": 460,
+      "code": "TDM",
+      "name": "Trường Đại học Thủ Dầu Một",
+      "alias": "dai-hoc-thu-dau-mot"
+    },
+    {
+      "id": 450,
+      "code": "TYS",
+      "name": "Trường Đại Học Y Khoa Phạm Ngọc Thạch",
+      "alias": "dai-hoc-y-khoa-pham-ngoc-thach"
+    },
+    {
+      "id": 425,
+      "code": "DTL",
+      "name": "Trường Đại Học Thăng Long",
+      "alias": "dai-hoc-thang-long"
+    },
+    {
+      "id": 421,
+      "code": "TLA",
+      "name": "Trường Đại Học Thủy Lợi",
+      "alias": "dai-hoc-thuy-loi-co-so-1"
+    },
+    {
+      "id": 347,
+      "code": "QST",
+      "name": "Trường Đại Học Khoa Học Tự Nhiên TPHCM",
+      "alias": "dai-hoc-khoa-hoc-tu-nhien-tphcm"
+    },
+    {
+      "id": 441,
+      "code": "VHH",
+      "name": "Trường Đại Học Văn Hóa Hà Nội",
+      "alias": "dai-hoc-van-hoa-ha-noi"
+    },
+    {
+      "id": 304,
+      "code": "DTT",
+      "name": "Trường Đại Học Tôn Đức Thắng",
+      "alias": "dai-hoc-ton-duc-thang"
+    },
+    {
+      "id": 562,
+      "code": "HVN",
+      "name": "Học Viện Nông Nghiệp Việt Nam",
+      "alias": "hoc-vien-nong-nghiep-viet-nam"
+    },
+    {
+      "id": 348,
+      "code": "QHX",
+      "name": "Trường Đại Học Khoa Học Xã Hội và Nhân Văn Hà Nội",
+      "alias": "dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-ha-noi"
+    },
+    {
+      "id": 368,
+      "code": "LPH",
+      "name": "Trường Đại Học Luật Hà Nội",
+      "alias": "dai-hoc-luat-ha-noi"
+    },
+    {
+      "id": 380,
+      "code": "QHF",
+      "name": "Trường Đại Học Ngoại Ngữ - ĐH Quốc gia Hà Nội",
+      "alias": "dai-hoc-ngoai-ngu-ha-noi"
+    },
+    {
+      "id": 224,
+      "code": "HBT",
+      "name": "Học viện Báo chí và Tuyên truyền",
+      "alias": "hoc-vien-bao-chi-va-tuyen-truyen"
+    },
+    {
+      "id": 346,
+      "code": "QHT",
+      "name": "Trường Đại Học Khoa Học Tự Nhiên Hà Nội",
+      "alias": "dai-hoc-khoa-hoc-tu-nhien-dai-hoc-quoc-gia-ha-noi"
+    },
+    {
+      "id": 352,
+      "code": "QHE",
+      "name": "Trường Đại Học Kinh Tế - ĐHQG Hà Nội",
+      "alias": "dai-hoc-kinh-te-ha-noi"
+    },
+    {
+      "id": 349,
+      "code": "QSX",
+      "name": "Trường Đại Học Khoa Học Xã Hội và Nhân Văn TPHCM",
+      "alias": "dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-tphcm"
+    },
+    {
+      "id": 295,
+      "code": "DTS",
+      "name": "Đại Học Sư Phạm Thái Nguyên",
+      "alias": "dai-hoc-su-pham-thai-nguyen"
+    },
+    {
+      "id": 487,
+      "code": "LCH",
+      "name": "Trường Sĩ Quan Chính Trị - Đại Học Chính Trị",
+      "alias": "truong-si-quan-chinh-tri-dai-hoc-chinh-tri"
+    },
+    {
+      "id": 318,
+      "code": "TCT",
+      "name": "Đại Học Cần Thơ",
+      "alias": "dai-hoc-can-tho"
+    },
+    {
+      "id": 548,
+      "code": "DKS",
+      "name": "Trường Đại học Kiểm Sát Hà Nội",
+      "alias": "dai-hoc-kiem-sat-ha-noi"
+    },
+    {
+      "id": 223,
+      "code": "BPH",
+      "name": "Học Viện Biên Phòng",
+      "alias": "hoc-vien-bien-phong"
+    },
+    {
+      "id": 266,
+      "code": "QHL",
+      "name": "Trường Đại học Luật – ĐHQG Hà Nội",
+      "alias": "dai-hoc-luat-dai-hoc-quoc-gia-ha-noi"
+    },
+    {
+      "id": 409,
+      "code": "DHS",
+      "name": "Trường Đại Học Sư Phạm Huế",
+      "alias": "dai-hoc-su-pham-hue"
+    },
+    {
+      "id": 313,
+      "code": "QSC",
+      "name": "Trường Đại Học Công Nghệ Thông Tin - ĐHQG TPHCM",
+      "alias": "dai-hoc-cong-nghe-thong-tin-dhqg-tphcm"
+    },
+    {
+      "id": 407,
+      "code": "SGD",
+      "name": "Trường Đại Học Sài Gòn",
+      "alias": "dai-hoc-sai-gon"
+    },
+    {
+      "id": 239,
+      "code": "NQH",
+      "name": "Học Viện Khoa Học Quân Sự - Hệ Quân sự",
+      "alias": "hoc-vien-khoa-hoc-quan-su-he-quan-su"
+    },
+    {
+      "id": 383,
+      "code": "NTS",
+      "name": "Trường Đại học Ngoại thương (Cơ sở II)",
+      "alias": "dai-hoc-ngoai-thuong-co-so-phia-nam"
+    },
+    {
+      "id": 579,
+      "code": "HTA",
+      "name": "Học viện Tòa án",
+      "alias": "hoc-vien-toa-an"
+    },
+    {
+      "id": 410,
+      "code": "DDS",
+      "name": "Trường Đại Học Sư Phạm - Đại Học Đà Nẵng",
+      "alias": "dai-hoc-su-pham-dai-hoc-da-nang"
+    },
+    {
+      "id": 412,
+      "code": "SP2",
+      "name": "Trường Đại Học Sư Phạm Hà Nội 2",
+      "alias": "dai-hoc-su-pham-ha-noi-2"
+    },
+    {
+      "id": 533,
+      "code": "QHS",
+      "name": "Trường Đại Học Giáo Dục - ĐHQG Hà Nội",
+      "alias": "dai-hoc-giao-duc-ha-noi"
+    },
+    {
+      "id": 442,
+      "code": "VHS",
+      "name": "Trường Đại Học Văn Hóa TPHCM",
+      "alias": "dai-hoc-van-hoa-tphcm"
+    },
+    {
+      "id": 415,
+      "code": "SPK",
+      "name": "Trường Đại Học Sư Phạm Kỹ Thuật TPHCM",
+      "alias": "dai-hoc-su-pham-ky-thuat-tphcm"
+    },
+    {
+      "id": 525,
+      "code": "HTN",
+      "name": "Học Viện Thanh Thiếu Niên Việt Nam",
+      "alias": "hoc-vien-thanh-thieu-nien-viet-nam"
+    },
+    {
+      "id": 254,
+      "code": "YQH",
+      "name": "Học Viện Quân Y - Hệ Quân sự",
+      "alias": "hoc-vien-quan-y-he-quan-su"
+    },
+    {
+      "id": 265,
+      "code": "QSK",
+      "name": "Trường Đại học Kinh Tế Luật TPHCM",
+      "alias": "dai-hoc-kinh-te-luat-tphcm"
+    },
+    {
+      "id": 236,
+      "code": "HEH",
+      "name": "Học Viện Hậu Cần - Hệ Quân sự",
+      "alias": "hoc-vien-hau-can-he-quan-su"
+    },
+    {
+      "id": 369,
+      "code": "LPS",
+      "name": "Trường Đại Học Luật TPHCM",
+      "alias": "dai-hoc-luat-tphcm"
+    },
+    {
+      "id": 381,
+      "code": "DDF",
+      "name": "Trường Đại Học Ngoại Ngữ Đà Nẵng",
+      "alias": "dai-hoc-ngoai-ngu-da-nang"
+    },
+    {
+      "id": 358,
+      "code": "KSA",
+      "name": "Đại Học Kinh Tế TPHCM",
+      "alias": "dai-hoc-kinh-te-tphcm"
+    },
+    {
+      "id": 471,
+      "code": "QHY",
+      "name": "Trường Đại học Y Dược - ĐHQG Hà Nội",
+      "alias": "dai-hoc-y-duoc-dai-hoc-quoc-gia-ha-noi"
+    },
+    {
+      "id": 301,
+      "code": "DDK",
+      "name": "Trường Đại Học Bách Khoa Đà Nẵng",
+      "alias": "dai-hoc-bach-khoa-da-nang"
+    },
+    {
+      "id": 379,
+      "code": "DHF",
+      "name": "Trường Đại Học Ngoại Ngữ Huế",
+      "alias": "dai-hoc-ngoai-ngu-hue"
+    },
+    {
+      "id": 303,
+      "code": "DMS",
+      "name": "Trường Đại Học Tài Chính Marketing",
+      "alias": "dai-hoc-tai-chinh-marketing"
+    },
+    {
+      "id": 331,
+      "code": "GSA",
+      "name": "Trường Đại Học Giao Thông Vận Tải (Cơ sở 2)",
+      "alias": "dai-hoc-giao-thong-van-tai-co-so-phia-nam"
+    },
+    {
+      "id": 386,
+      "code": "TSN",
+      "name": "Trường Đại Học Nha Trang",
+      "alias": "dai-hoc-nha-trang"
+    },
+    {
+      "id": 283,
+      "code": "LBH",
+      "name": "Trường Sĩ Quan Lục Quân 2 - Đại học Nguyễn Huệ",
+      "alias": "truong-si-quan-luc-quan-2-dai-hoc-nguyen-hue"
+    },
+    {
+      "id": 228,
+      "code": "BVS",
+      "name": "Học Viện Công Nghệ Bưu Chính Viễn Thông (Cơ sở TP.HCM)",
+      "alias": "hoc-vien-cong-nghe-buu-chinh-vien-thong-phia-nam"
+    },
+    {
+      "id": 522,
+      "code": "YKV",
+      "name": "Trường Đại Học Y Khoa Vinh",
+      "alias": "dai-hoc-y-khoa-vinh"
+    },
+    {
+      "id": 552,
+      "code": "YDN",
+      "name": "Trường Đại học Kỹ thuật Y Dược Đà Nẵng",
+      "alias": "dai-hoc-ky-thuat-y-duoc-da-nang"
+    },
+    {
+      "id": 445,
+      "code": "DTY",
+      "name": "Trường Đại Học Y Dược Thái Nguyên",
+      "alias": "dai-hoc-y-duoc-thai-nguyen"
+    },
+    {
+      "id": 444,
+      "code": "DHY",
+      "name": "Trường Đại Học Y Dược Huế",
+      "alias": "dai-hoc-y-duoc-hue"
+    },
+    {
+      "id": 270,
+      "code": "DDY",
+      "name": "Trường Y Dược Đà Nẵng",
+      "alias": "truong-y-duoc-da-nang"
+    },
+    {
+      "id": 361,
+      "code": "KTS",
+      "name": "Trường Đại Học Kiến Trúc TPHCM",
+      "alias": "dai-hoc-kien-truc-tphcm"
+    },
+    {
+      "id": 555,
+      "code": "HCA",
+      "name": "Học Viện Chính Trị Công An Nhân Dân",
+      "alias": "hoc-vien-chinh-tri-cong-an-nhan-dan"
+    },
+    {
+      "id": 462,
+      "code": "QSY",
+      "name": "Trường Đại học Khoa học sức khỏe TPHCM",
+      "alias": "dai-hoc-khoa-hoc-suc-khoe-tphcm"
+    },
+    {
+      "id": 402,
+      "code": "QSQ",
+      "name": "Trường Đại Học Quốc Tế - ĐHQG TPHCM",
+      "alias": "dai-hoc-quoc-te-dhqg-tphcm"
+    },
+    {
+      "id": 340,
+      "code": "THV",
+      "name": "Trường Đại Học Hùng Vương",
+      "alias": "dai-hoc-hung-vuong"
+    },
+    {
+      "id": 342,
+      "code": "THP",
+      "name": "Trường Đại Học Hải Phòng",
+      "alias": "dai-hoc-hai-phong"
+    },
+    {
+      "id": 479,
+      "code": "HCP",
+      "name": "Học Viện Chính Sách và Phát Triển",
+      "alias": "hoc-vien-chinh-sach-va-phat-trien"
+    },
+    {
+      "id": 296,
+      "code": "MHN",
+      "name": "Trường Đại Học Mở Hà Nội",
+      "alias": "dai-hoc-mo-ha-noi"
+    },
+    {
+      "id": 316,
+      "code": "LDA",
+      "name": "Trường Đại Học Công Đoàn",
+      "alias": "dai-hoc-cong-doan"
+    },
+    {
+      "id": 338,
+      "code": "HHA",
+      "name": "Trường Đại Học Hàng Hải Việt Nam",
+      "alias": "dai-hoc-hang-hai-viet-nam"
+    },
+    {
+      "id": 360,
+      "code": "KTA",
+      "name": "Trường Đại Học Kiến Trúc Hà Nội",
+      "alias": "dai-hoc-kien-truc-ha-noi"
+    },
+    {
+      "id": 435,
+      "code": "TDV",
+      "name": "Trường Đại Học Vinh",
+      "alias": "dai-hoc-vinh"
+    },
+    {
+      "id": 297,
+      "code": "QSA",
+      "name": "Trường Đại Học An Giang",
+      "alias": "dai-hoc-an-giang"
+    },
+    {
+      "id": 231,
+      "code": "HCH",
+      "name": "Học Viện Hành Chính và Quản trị công",
+      "alias": "hoc-vien-hanh-chinh-va-quan-tri-cong"
+    },
+    {
+      "id": 459,
+      "code": "SPD",
+      "name": "Trường Đại Học Đồng Tháp",
+      "alias": "dai-hoc-dong-thap"
+    },
+    {
+      "id": 1330,
+      "code": "QHK",
+      "name": "Trường Khoa học liên ngành và Nghệ thuật Hà Nội",
+      "alias": "truong-khoa-hoc-lien-nganh-va-nghe-thuat-ha-noi"
+    },
+    {
+      "id": 432,
+      "code": "TTN",
+      "name": "Trường Đại Học Tây Nguyên",
+      "alias": "dai-hoc-tay-nguyen"
+    },
+    {
+      "id": 399,
+      "code": "DQN",
+      "name": "Trường Đại Học Quy Nhơn",
+      "alias": "dai-hoc-quy-nhon"
+    },
+    {
+      "id": 264,
+      "code": "DHC",
+      "name": "Khoa Giáo Dục Thể Chất Huế",
+      "alias": "khoa-giao-duc-the-chat-hue"
+    },
+    {
+      "id": 417,
+      "code": "GNT",
+      "name": "Trường Đại Học Sư Phạm Nghệ Thuật Trung Ương",
+      "alias": "dai-hoc-su-pham-nghe-thuat-trung-uong"
+    },
+    {
+      "id": 353,
+      "code": "DDQ",
+      "name": "Trường Đại Học Kinh Tế – Đại Học Đà Nẵng",
+      "alias": "dai-hoc-kinh-te-dai-hoc-da-nang"
+    },
+    {
+      "id": 267,
+      "code": "DTF",
+      "name": "Trường Ngoại Ngữ Thái Nguyên",
+      "alias": "truong-ngoai-ngu-thai-nguyen"
+    },
+    {
+      "id": 573,
+      "code": "HLU",
+      "name": "Trường Đại Học Hạ Long",
+      "alias": "dai-hoc-ha-long"
+    },
+    {
+      "id": 480,
+      "code": "DKT",
+      "name": "Trường Đại Học Hải Dương",
+      "alias": "dai-hoc-hai-duong"
+    },
+    {
+      "id": 400,
+      "code": "DQB",
+      "name": "Trường Đại Học Quảng Bình",
+      "alias": "dai-hoc-quang-binh"
+    },
+    {
+      "id": 397,
+      "code": "DPQ",
+      "name": "Trường Đại Học Phạm Văn Đồng",
+      "alias": "dai-hoc-pham-van-dong"
+    },
+    {
+      "id": 337,
+      "code": "HHT",
+      "name": "Trường Đại Học Hà Tĩnh",
+      "alias": "dai-hoc-ha-tinh"
+    },
+    {
+      "id": 171,
+      "code": "DMT",
+      "name": "Trường Đại học Tài Nguyên và Môi Trường Hà Nội",
+      "alias": "dai-hoc-tai-nguyen-va-moi-truong-ha-noi"
+    },
+    {
+      "id": 232,
+      "code": "HCS",
+      "name": "Học Viện Hành Chính Và Quản Trị Công (phía Nam)",
+      "alias": "hoc-vien-hanh-chinh-va-quan-tri-cong-phia-nam"
+    },
+    {
+      "id": 385,
+      "code": "NHS",
+      "name": "Trường Đại Học Ngân Hàng TPHCM",
+      "alias": "dai-hoc-ngan-hang-tphcm"
+    },
+    {
+      "id": 366,
+      "code": "DLX",
+      "name": "Trường Đại Học Lao Động – Xã Hội",
+      "alias": "dai-hoc-lao-dong-xa-hoi-co-so-ha-noi"
+    },
+    {
+      "id": 306,
+      "code": "DBL",
+      "name": "Trường Đại Học Bạc Liêu",
+      "alias": "dai-hoc-bac-lieu"
+    },
+    {
+      "id": 401,
+      "code": "DQU",
+      "name": "Trường Đại Học Quảng Nam",
+      "alias": "dai-hoc-quang-nam"
+    },
+    {
+      "id": 367,
+      "code": "DLS",
+      "name": "Trường Đại Học Lao Động – Xã Hội (Cơ sở II)",
+      "alias": "dai-hoc-lao-dong-xa-hoi-co-so-phia-nam"
+    },
+    {
+      "id": 396,
+      "code": "DPY",
+      "name": "Trường Đại Học Phú Yên",
+      "alias": "dai-hoc-phu-yen"
+    },
+    {
+      "id": 273,
+      "code": "DDP",
+      "name": "Phân Hiệu Đại Học Đà Nẵng tại Kon Tum",
+      "alias": "phan-hieu-dai-hoc-da-nang-tai-kon-tum"
+    },
+    {
+      "id": 418,
+      "code": "TDH",
+      "name": "Trường Đại Học Sư Phạm Thể Dục Thể Thao Hà Nội",
+      "alias": "dai-hoc-su-pham-the-duc-the-thao-ha-noi"
+    },
+    {
+      "id": 547,
+      "code": "KCC",
+      "name": "Trường Đại học Kỹ Thuật Công Nghệ Cần Thơ",
+      "alias": "dai-hoc-ky-thuat-cong-nghe-can-tho"
+    },
+    {
+      "id": 268,
+      "code": "QHQ",
+      "name": "Trường Quốc Tế  - ĐHQG Hà Nội",
+      "alias": "truong-quoc-te-dai-hoc-quoc-gia-ha-noi"
+    },
+    {
+      "id": 531,
+      "code": "KCN",
+      "name": "Trường Đại Học Khoa Học Và Công Nghệ Hà Nội",
+      "alias": "dai-hoc-khoa-hoc-va-cong-nghe-ha-noi"
+    },
+    {
+      "id": 550,
+      "code": "DCV",
+      "name": "Trường Đại học Công nghiệp Vinh",
+      "alias": "dai-hoc-cong-nghiep-vinh"
+    },
+    {
+      "id": 467,
+      "code": "DVT",
+      "name": "Trường Đại Học Trà Vinh",
+      "alias": "dai-hoc-tra-vinh"
+    },
+    {
+      "id": 391,
+      "code": "NLS",
+      "name": "Trường Đại Học Nông Lâm TPHCM",
+      "alias": "dai-hoc-nong-lam-tphcm"
+    },
+    {
+      "id": 580,
+      "code": "HVC",
+      "name": "Học viện cán bộ TPHCM",
+      "alias": "hoc-vien-can-bo-tphcm"
+    },
+    {
+      "id": 443,
+      "code": "XDA",
+      "name": "Trường Đại Học Xây Dựng Hà Nội",
+      "alias": "dai-hoc-xay-dung-ha-noi"
+    },
+    {
+      "id": 413,
+      "code": "SKH",
+      "name": "Trường Đại Học Sư Phạm Kỹ Thuật Hưng Yên",
+      "alias": "dai-hoc-su-pham-ky-thuat-hung-yen"
+    },
+    {
+      "id": 376,
+      "code": "MBS",
+      "name": "Trường Đại Học Mở TPHCM",
+      "alias": "dai-hoc-mo-tphcm"
+    },
+    {
+      "id": 474,
+      "code": "FBU",
+      "name": "Trường Đại Học Tài Chính Ngân Hàng Hà Nội",
+      "alias": "dai-hoc-tai-chinh-ngan-hang-ha-noi"
+    },
+    {
+      "id": 58,
+      "code": "GTA",
+      "name": "Trường Đại học Công nghệ Giao thông vận tải",
+      "alias": "dai-hoc-cong-nghe-giao-thong-van-tai"
+    },
+    {
+      "id": 375,
+      "code": "MDA",
+      "name": "Trường Đại Học Mỏ Địa Chất",
+      "alias": "dai-hoc-mo-dia-chat"
+    },
+    {
+      "id": 455,
+      "code": "DDL",
+      "name": "Trường Đại Học Điện Lực",
+      "alias": "dai-hoc-dien-luc"
+    },
+    {
+      "id": 428,
+      "code": "TDS",
+      "name": "Trường Đại Học Thể Dục Thể Thao TPHCM",
+      "alias": "dai-hoc-the-duc-the-thao-tphcm"
+    },
+    {
+      "id": 325,
+      "code": "DPD",
+      "name": "Trường Đại Học Phương Đông",
+      "alias": "dai-hoc-phuong-dong"
+    },
+    {
+      "id": 132,
+      "code": "VLU",
+      "name": "Trường Đại Học Sư Phạm Kỹ Thuật Vĩnh Long",
+      "alias": "dai-hoc-su-pham-ky-thuat-vinh-long"
+    },
+    {
+      "id": 362,
+      "code": "KTD",
+      "name": "Trường Đại Học Kiến Trúc Đà Nẵng",
+      "alias": "dai-hoc-kien-truc-da-nang"
+    },
+    {
+      "id": 350,
+      "code": "DQK",
+      "name": "Trường Đại Học Kinh Doanh và Công Nghệ Hà Nội",
+      "alias": "dai-hoc-kinh-doanh-va-cong-nghe-ha-noi"
+    },
+    {
+      "id": 364,
+      "code": "DTK",
+      "name": "Trường Đại Học Kỹ Thuật Công Nghiệp Thái Nguyên",
+      "alias": "dai-hoc-ky-thuat-cong-nghiep-thai-nguyen"
+    },
+    {
+      "id": 419,
+      "code": "STS",
+      "name": "Trường Đại Học Sư Phạm Thể Dục Thể Thao TPHCM",
+      "alias": "dai-hoc-su-pham-the-duc-the-thao-tphcm"
+    },
+    {
+      "id": 584,
+      "code": "UKH",
+      "name": "Trường Đại học Khánh Hòa",
+      "alias": "dai-hoc-khanh-hoa"
+    },
+    {
+      "id": 1310,
+      "code": "DSK",
+      "name": "Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng",
+      "alias": "dai-hoc-su-pham-ky-thuat-dai-hoc-da-nang"
+    },
+    {
+      "id": 572,
+      "code": "NHB",
+      "name": "Học Viện Ngân Hàng (Phân Viện Bắc Ninh)",
+      "alias": "hoc-vien-ngan-hang-phan-vien-bac-ninh"
+    },
+    {
+      "id": 1316,
+      "code": "DHI",
+      "name": "Khoa Quốc tế - Đại học Huế",
+      "alias": "khoa-quoc-te-dai-hoc-hue"
+    },
+    {
+      "id": 557,
+      "code": "CMC",
+      "name": "Trường Đại Học CMC",
+      "alias": "dai-hoc-cmc"
+    },
+    {
+      "id": 473,
+      "code": "NTT",
+      "name": "Trường Đại Học Nguyễn Tất Thành",
+      "alias": "dai-hoc-nguyen-tat-thanh"
+    },
+    {
+      "id": 351,
+      "code": "DHK",
+      "name": "Trường Đại Học Kinh Tế - Đại Học Huế",
+      "alias": "dai-hoc-kinh-te-dai-hoc-hue"
+    },
+    {
+      "id": 263,
+      "code": "DHD",
+      "name": "Trường Du Lịch - Đại Học Huế",
+      "alias": "truong-du-lich-dai-hoc-hue"
+    },
+    {
+      "id": 279,
+      "code": "KGH",
+      "name": "Trường Sĩ Quan Không Quân - Hệ Đại học",
+      "alias": "truong-si-quan-khong-quan-he-dai-hoc"
+    },
+    {
+      "id": 262,
+      "code": "DTC",
+      "name": "Trường Đại học Công Nghệ Thông Tin và Truyền Thông Thái Nguyên",
+      "alias": "dai-hoc-cong-nghe-thong-tin-va-truyen-thong-thai-nguyen"
+    },
+    {
+      "id": 286,
+      "code": "HGH",
+      "name": "Trường Sĩ Quan Phòng Hóa",
+      "alias": "truong-si-quan-phong-hoa"
+    },
+    {
+      "id": 293,
+      "code": "TGH",
+      "name": "Trường Sĩ Quan Tăng - Thiết Giáp",
+      "alias": "truong-siquan-tang-thiet-giap"
+    },
+    {
+      "id": 257,
+      "code": "HVQ",
+      "name": "Học Viện Quản Lý Giáo Dục",
+      "alias": "hoc-vien-quan-ly-giao-duc"
+    },
+    {
+      "id": 320,
+      "code": "DDT",
+      "name": "Đại Học Duy Tân",
+      "alias": "dai-hoc-duy-tan"
+    },
+    {
+      "id": 539,
+      "code": "DNC",
+      "name": "Trường Đại học Nam Cần Thơ",
+      "alias": "dai-hoc-nam-can-tho"
+    },
+    {
+      "id": 322,
+      "code": "HIU",
+      "name": "Trường Đại Học Quốc Tế Hồng Bàng",
+      "alias": "dai-hoc-quoc-te-hong-bang"
+    },
+    {
+      "id": 463,
+      "code": "TTU",
+      "name": "Trường Đại học Tân Tạo",
+      "alias": "dai-hoc-tan-tao"
+    },
+    {
+      "id": 429,
+      "code": "TTD",
+      "name": "Trường Đại Học Thể Dục Thể Thao Đà Nẵng",
+      "alias": "dai-hoc-the-duc-the-thao-da-nang"
+    },
+    {
+      "id": 319,
+      "code": "DCL",
+      "name": "Trường Đại Học Cửu Long",
+      "alias": "dai-hoc-cuu-long"
+    },
+    {
+      "id": 326,
+      "code": "DVL",
+      "name": "Trường Đại Học Văn Lang",
+      "alias": "dai-hoc-van-lang"
+    },
+    {
+      "id": 393,
+      "code": "DPC",
+      "name": "Trường Đại Học Phan Châu Trinh",
+      "alias": "dai-hoc-phan-chau-trinh"
+    },
+    {
+      "id": 536,
+      "code": "UKB",
+      "name": "Trường Đại Học Kinh Bắc",
+      "alias": "dai-hoc-kinh-bac"
+    },
+    {
+      "id": 339,
+      "code": "ETU",
+      "name": "Trường Đại Học Hòa Bình",
+      "alias": "dai-hoc-hoa-binh"
+    },
+    {
+      "id": 458,
+      "code": "DDN",
+      "name": "Trường Đại Học Đại Nam",
+      "alias": "dai-hoc-dai-nam"
+    },
+    {
+      "id": 437,
+      "code": "VTT",
+      "name": "Trường Đại Học Võ Trường Toản",
+      "alias": "dai-hoc-vo-truong-toan"
+    },
+    {
+      "id": 457,
+      "code": "DAD",
+      "name": "Trường Đại Học Đông Á",
+      "alias": "dai-hoc-dong-a"
+    },
+    {
+      "id": 275,
+      "code": "SNH",
+      "name": "Trường Sĩ Quan Công Binh - Hệ Quân sự - Đại học Ngô Quyền",
+      "alias": "truong-si-quan-cong-binh-he-quan-su-dai-hoc-ngo-quyen"
+    },
+    {
+      "id": 292,
+      "code": "DCH",
+      "name": "Trường Sĩ Quan Đặc Công",
+      "alias": "truong-si-quan-dac-cong"
+    },
+    {
+      "id": 527,
+      "code": "HCB",
+      "name": "Trường Đại Học Kỹ Thuật - Hậu Cần Công An Nhân Dân (Phía Bắc)",
+      "alias": "dai-hoc-ky-thuat-hau-can-cong-an-nhan-dan-phia-bac"
+    },
+    {
+      "id": 528,
+      "code": "HCN",
+      "name": "Trường Đại Học Kỹ Thuật - Hậu Cần Công An Nhân Dân (Phía Nam)",
+      "alias": "dai-hoc-ky-thuat-hau-can-cong-an-nhan-dan-phia-nam"
+    },
+    {
+      "id": 284,
+      "code": "PBH",
+      "name": "Trường Sĩ Quan Pháo Binh",
+      "alias": "truong-si-quan-phao-binh"
+    },
+    {
+      "id": 1325,
+      "code": "KSV",
+      "name": "Đại học Kinh Tế TPHCM - Phân hiệu Vĩnh Long",
+      "alias": "dai-hoc-kinh-te-tphcm-phan-hieu-vinh-long"
+    },
+    {
+      "id": 1314,
+      "code": "QHD",
+      "name": "Trường Quản Trị và Kinh Doanh - ĐHQG Hà Nội",
+      "alias": "truong-quan-tri-va-kinh-doanh-dh-quoc-gia-ha-noi"
+    },
+    {
+      "id": 436,
+      "code": "VGU",
+      "name": "Trường Đại Học Việt Đức",
+      "alias": "dai-hoc-viet-duc"
+    },
+    {
+      "id": 422,
+      "code": "TLS",
+      "name": "Trường Đại Học Thủy Lợi (Cơ sở 2)",
+      "alias": "dai-hoc-thuy-loi-co-so-2"
+    },
+    {
+      "id": 17,
+      "code": "SDU",
+      "name": "Trường Đại học Sao Đỏ",
+      "alias": "dai-hoc-sao-do"
+    },
+    {
+      "id": 395,
+      "code": "PCS",
+      "name": "Trường Đại Học Phòng Cháy Chữa Cháy (phía Nam)",
+      "alias": "dai-hoc-phong-chay-chua-chay-phia-nam"
+    },
+    {
+      "id": 394,
+      "code": "PCH",
+      "name": "Trường Đại Học Phòng Cháy Chữa Cháy (Phía Bắc)",
+      "alias": "dai-hoc-phong-chay-chua-chay-phia-bac"
+    },
+    {
+      "id": 575,
+      "code": "NLN",
+      "name": "Phân hiệu Đại học Nông Lâm TPHCM tại Ninh Thuận",
+      "alias": "phan-hieu-dai-hoc-nong-lam-tphcm-tai-ninh-thuan"
+    },
+    {
+      "id": 433,
+      "code": "DTD",
+      "name": "Trường Đại Học Tây Đô",
+      "alias": "dai-hoc-tay-do"
+    },
+    {
+      "id": 363,
+      "code": "DKC",
+      "name": "Trường Đại học Công Nghệ TPHCM",
+      "alias": "dai-hoc-cong-nghe-tphcm"
+    },
+    {
+      "id": 327,
+      "code": "DDU",
+      "name": "Trường Đại Học Đông Đô",
+      "alias": "dai-hoc-dong-do"
+    },
+    {
+      "id": 371,
+      "code": "DLH",
+      "name": "Trường Đại Học Lạc Hồng",
+      "alias": "dai-hoc-lac-hong"
+    },
+    {
+      "id": 520,
+      "code": "DDB",
+      "name": "Trường Đại Học Thành Đông",
+      "alias": "dai-hoc-thanh-dong"
+    },
+    {
+      "id": 465,
+      "code": "DHA",
+      "name": "Trường Đại học Luật Huế",
+      "alias": "dai-hoc-luat-dai-hoc-hue"
+    },
+    {
+      "id": 453,
+      "code": "DYD",
+      "name": "Trường Đại Học Yersin Đà Lạt",
+      "alias": "dai-hoc-yersin-da-lat"
+    },
+    {
+      "id": 29,
+      "code": "TDD",
+      "name": "Trường Đại học Thành Đô",
+      "alias": "dai-hoc-thanh-do"
+    },
+    {
+      "id": 305,
+      "code": "DBD",
+      "name": "Trường Đại Học Bình Dương",
+      "alias": "dai-hoc-binh-duong"
+    },
+    {
+      "id": 323,
+      "code": "DTV",
+      "name": "Trường Đại Học Lương Thế Vinh",
+      "alias": "dai-hoc-luong-the-vinh"
+    },
+    {
+      "id": 1323,
+      "code": "VJU",
+      "name": "Trường Đại học Việt Nhật - ĐHQG Hà Nội",
+      "alias": "dai-hoc-viet-nhat-ha-noi"
+    },
+    {
+      "id": 299,
+      "code": "BVU",
+      "name": "Trường Đại Học Bà Rịa – Vũng Tàu",
+      "alias": "dai-hoc-ba-ria-vung-tau"
+    },
+    {
+      "id": 377,
+      "code": "DHN",
+      "name": "Trường Đại Học Nghệ Thuật Huế",
+      "alias": "dai-hoc-nghe-thuat-hue"
+    },
+    {
+      "id": 553,
+      "code": "MIT",
+      "name": "Trường Đại học Công nghệ Miền Đông",
+      "alias": "dai-hoc-cong-nghe-mien-dong"
+    },
+    {
+      "id": 329,
+      "code": "FPT",
+      "name": "Trường Đại Học FPT",
+      "alias": "dai-hoc-fpt"
+    },
+    {
+      "id": 468,
+      "code": "DKB",
+      "name": "Trường Đại Học Kinh Tế Kỹ Thuật Bình Dương",
+      "alias": "dai-hoc-kinh-te-ky-thuat-binh-duong"
+    },
+    {
+      "id": 354,
+      "code": "UEF",
+      "name": "Trường Đại Học Kinh Tế Tài Chính TPHCM",
+      "alias": "dai-hoc-kinh-te-tai-chinh-tphcm"
+    },
+    {
+      "id": 168,
+      "code": "DFA",
+      "name": "Trường Đại học Tài chính Quản trị kinh doanh",
+      "alias": "dai-hoc-tai-chinh-quan-tri-kinh-doanh"
+    },
+    {
+      "id": 430,
+      "code": "TTG",
+      "name": "Trường Đại Học Tiền Giang",
+      "alias": "dai-hoc-tien-giang"
+    },
+    {
+      "id": 359,
+      "code": "DTE",
+      "name": "Trường Đại học Kinh tế Quản trị kinh doanh Thái Nguyên",
+      "alias": "dai-hoc-kinh-te-quan-tri-kinh-doanh-thai-nguyen"
+    },
+    {
+      "id": 526,
+      "code": "PVU",
+      "name": "Trường Đại Học Dầu Khí Việt Nam",
+      "alias": "dai-hoc-dau-khi-viet-nam"
+    },
+    {
+      "id": 378,
+      "code": "DNT",
+      "name": "Trường Đại Học Ngoại Ngữ Tin Học TPHCM",
+      "alias": "dai-hoc-ngoai-ngu-tin-hoc-tphcm"
+    },
+    {
+      "id": 416,
+      "code": "SKV",
+      "name": "Trường Đại Học Sư Phạm Kỹ Thuật Vinh",
+      "alias": "dai-hoc-su-pham-ky-thuat-vinh"
+    },
+    {
+      "id": 78,
+      "code": "CEA",
+      "name": "Trường Đại học Kinh Tế Nghệ An",
+      "alias": "dai-hoc-kinh-te-nghe-an"
+    },
+    {
+      "id": 370,
+      "code": "LNH",
+      "name": "Trường Đại Học Lâm nghiệp",
+      "alias": "dai-hoc-lam-nghiep"
+    },
+    {
+      "id": 438,
+      "code": "DVH",
+      "name": "Trường Đại Học Văn Hiến",
+      "alias": "dai-hoc-van-hien"
+    },
+    {
+      "id": 398,
+      "code": "DQT",
+      "name": "Trường Đại Học Quang Trung",
+      "alias": "dai-hoc-quang-trung"
+    },
+    {
+      "id": 334,
+      "code": "HSU",
+      "name": "Trường Đại Học Hoa Sen",
+      "alias": "dai-hoc-hoa-sen"
+    },
+    {
+      "id": 510,
+      "code": "DPT",
+      "name": "Trường Đại Học Phan Thiết",
+      "alias": "dai-hoc-phan-thiet"
+    },
+    {
+      "id": 545,
+      "code": "DVP",
+      "name": "Trường Đại Học Trưng Vương",
+      "alias": "dai-hoc-trung-vuong"
+    },
+    {
+      "id": 454,
+      "code": "YDD",
+      "name": "Trường Đại Học Điều Dưỡng Nam Định",
+      "alias": "dai-hoc-dieu-duong-nam-dinh"
+    },
+    {
+      "id": 1313,
+      "code": "THU",
+      "name": "Trường Đại học Y khoa Tokyo Việt Nam",
+      "alias": "dai-hoc-y-khoa-tokyo-viet-nam"
+    },
+    {
+      "id": 485,
+      "code": "DCD",
+      "name": "Trường Đại Học Công Nghệ Đồng Nai",
+      "alias": "dai-hoc-cong-nghe-dong-nai"
+    },
+    {
+      "id": 494,
+      "code": "EIU",
+      "name": "Trường Đại Học Quốc Tế Miền Đông",
+      "alias": "dai-hoc-quoc-te-mien-dong"
+    },
+    {
+      "id": 1312,
+      "code": "DDV",
+      "name": "Viện nghiên cứu và đào tạo Việt Anh - Đại học Đà Nẵng",
+      "alias": "vien-nghien-cuu-va-dao-tao-viet-anh-dai-hoc-da-nang"
+    },
+    {
+      "id": 427,
+      "code": "TDB",
+      "name": "Trường Đại Học Thể Dục Thể Thao Bắc Ninh",
+      "alias": "dai-hoc-the-duc-the-thao-bac-ninh"
+    },
+    {
+      "id": 1317,
+      "code": "DHE",
+      "name": "Khoa Kỹ thuật và Công nghệ - Đại học Huế",
+      "alias": "khoa-ky-thuat-va-cong-nghe-dai-hoc-hue"
+    },
+    {
+      "id": 482,
+      "code": "DTB",
+      "name": "Trường Đại Học Thái Bình",
+      "alias": "dai-hoc-thai-binh"
+    },
+    {
+      "id": 1328,
+      "code": "HVD",
+      "name": "Học Viện Dân Tộc",
+      "alias": "hoc-vien-dan-toc"
+    },
+    {
+      "id": 344,
+      "code": "DHT",
+      "name": "Trường Đại Học Khoa Học Huế",
+      "alias": "dai-hoc-khoa-hoc-hue"
+    },
+    {
+      "id": 345,
+      "code": "DTZ",
+      "name": "Trường Đại Học Khoa Học Thái Nguyên",
+      "alias": "dai-hoc-khoa-hoc-thai-nguyen"
+    },
+    {
+      "id": 343,
+      "code": "HDT",
+      "name": "Trường Đại Học Hồng Đức",
+      "alias": "dai-hoc-hong-duc"
+    },
+    {
+      "id": 469,
+      "code": "DNU",
+      "name": "Trường Đại Học Đồng Nai",
+      "alias": "dai-hoc-dong-nai"
+    },
+    {
+      "id": 530,
+      "code": "LNS",
+      "name": "Phân hiệu Đại Học Lâm nghiệp tại Đồng Nai",
+      "alias": "phan-hieu-dai-hoc-lam-nghiep-tai-dong-nai"
+    },
+    {
+      "id": 470,
+      "code": "DTM",
+      "name": "Trường Đại học Tài Nguyên và Môi Trường TPHCM",
+      "alias": "dai-hoc-tai-nguyen-va-moi-truong-tphcm"
+    },
+    {
+      "id": 384,
+      "code": "NTU",
+      "name": "Trường Đại Học Nguyễn Trãi",
+      "alias": "dai-hoc-nguyen-trai"
+    },
+    {
+      "id": 25,
+      "code": "CCM",
+      "name": "Trường Đại Học Công Nghiệp Dệt May Hà Nội",
+      "alias": "dai-hoc-cong-nghiep-det-may-ha-noi"
+    },
+    {
+      "id": 461,
+      "code": "VUI",
+      "name": "Trường Đại Học Công Nghiệp Việt Trì",
+      "alias": "dai-hoc-cong-nghiep-viet-tri"
+    },
+    {
+      "id": 1334,
+      "code": "QSP",
+      "name": "Phân hiệu Đại học Quốc gia TPHCM tại Bến Tre",
+      "alias": "phan-hieu-dai-hoc-quoc-gia-tphcm-tai-ben-tre"
+    },
+    {
+      "id": 389,
+      "code": "DHL",
+      "name": "Trường Đại Học Nông Lâm Huế",
+      "alias": "dai-hoc-nong-lam-hue"
+    },
+    {
+      "id": 477,
+      "code": "DTQ",
+      "name": "Khoa Quốc Tế - Đại Học Thái Nguyên",
+      "alias": "khoa-quoc-te-dai-hoc-thai-nguyen"
+    },
+    {
+      "id": 405,
+      "code": "SIU",
+      "name": "Trường Đại Học Quốc Tế Sài Gòn",
+      "alias": "dai-hoc-quoc-te-sai-gon"
+    },
+    {
+      "id": 307,
+      "code": "DCA",
+      "name": "Trường Đại Học Chu Văn An",
+      "alias": "dai-hoc-chu-van-an"
+    },
+    {
+      "id": 355,
+      "code": "DLA",
+      "name": "Trường Đại Học Kinh Tế Công Nghiệp Long An",
+      "alias": "dai-hoc-kinh-te-cong-nghiep-long-an"
+    },
+    {
+      "id": 403,
+      "code": "DBH",
+      "name": "Trường Đại Học Quốc Tế Bắc Hà",
+      "alias": "dai-hoc-quoc-te-bac-ha"
+    },
+    {
+      "id": 414,
+      "code": "SKN",
+      "name": "Trường Đại Học Sư Phạm Kỹ Thuật Nam Định",
+      "alias": "dai-hoc-su-pham-ky-thuat-nam-dinh"
+    },
+    {
+      "id": 574,
+      "code": "NLG",
+      "name": "Phân hiệu Đại học Nông Lâm TPHCM tại Gia Lai",
+      "alias": "phan-hieu-dai-hoc-nong-lam-tphcm-tai-gia-lai"
+    },
+    {
+      "id": 390,
+      "code": "DTN",
+      "name": "Trường Đại Học Nông Lâm Thái Nguyên",
+      "alias": "dai-hoc-nong-lam-thai-nguyen"
+    },
+    {
+      "id": 1331,
+      "code": "UMT",
+      "name": "Trường Đại học Quản lý và công nghệ TPHCM",
+      "alias": "dai-hoc-quan-ly-va-cong-nghe-tphcm"
+    },
+    {
+      "id": 434,
+      "code": "DCQ",
+      "name": "Trường Đại Học Công Nghệ và Quản Lý Hữu Nghị",
+      "alias": "dai-hoc-cong-nghe-va-quan-ly-huu-nghi"
+    },
+    {
+      "id": 272,
+      "code": "DHQ",
+      "name": "Phân Hiệu Đại Học Huế tại Quảng Trị",
+      "alias": "phan-hieu-dai-hoc-hue-tai-quang-tri"
+    },
+    {
+      "id": 424,
+      "code": "TBD",
+      "name": "Trường Đại Học Thái Bình Dương",
+      "alias": "dai-hoc-thai-binh-duong"
+    },
+    {
+      "id": 578,
+      "code": "DHV",
+      "name": "Trường Đại học Hùng Vương TPHCM",
+      "alias": "dai-hoc-hung-vuong-tphcm"
+    },
+    {
+      "id": 537,
+      "code": "DVB",
+      "name": "Trường Đại Học Kinh tế công nghệ Thái Nguyên",
+      "alias": "dai-hoc-kinh-te-cong-nghe-thai-nguyen"
+    },
+    {
+      "id": 324,
+      "code": "DPX",
+      "name": "Trường Đại Học Phú Xuân",
+      "alias": "dai-hoc-phu-xuan"
+    },
+    {
+      "id": 321,
+      "code": "HPU",
+      "name": "Trường Đại học Quản lý và Công nghệ Hải Phòng",
+      "alias": "dai-hoc-quan-ly-va-cong-nghe-hai-phong"
+    },
+    {
+      "id": 472,
+      "code": "MTU",
+      "name": "Trường Đại Học Xây Dựng Miền Tây",
+      "alias": "dai-hoc-xay-dung-mien-tay"
+    },
+    {
+      "id": 481,
+      "code": "VHD",
+      "name": "Trường Đại Học Công Nghiệp Việt - Hung",
+      "alias": "dai-hoc-cong-nghiep-viet-hung"
+    },
+    {
+      "id": 1332,
+      "code": "LNA",
+      "name": "Phân hiệu Đại học Lâm nghiệp tỉnh Gia Lai",
+      "alias": "phan-hieu-dai-hoc-lam-nghiep-tinh-gia-lai"
+    },
+    {
+      "id": 524,
+      "code": "NHP",
+      "name": "Học Viện Ngân Hàng (Phân Viện Phú Yên)",
+      "alias": "hoc-vien-ngan-hang-phan-vien-phu-yen"
+    },
+    {
+      "id": 170,
+      "code": "UFA",
+      "name": "Trường Đại học Tài Chính Kế Toán",
+      "alias": "dai-hoc-tai-chinh-ke-toan"
+    },
+    {
+      "id": 314,
+      "code": "GDU",
+      "name": "Trường Đại Học Gia Định",
+      "alias": "dai-hoc-gia-dinh"
+    },
+    {
+      "id": 309,
+      "code": "DDM",
+      "name": "Trường Đại Học Công Nghiệp Quảng Ninh",
+      "alias": "dai-hoc-cong-nghiep-quang-ninh"
+    },
+    {
+      "id": 476,
+      "code": "XDT",
+      "name": "Trường Đại Học Xây Dựng Miền Trung",
+      "alias": "dai-hoc-xay-dung-mien-trung"
+    },
+    {
+      "id": 312,
+      "code": "DSG",
+      "name": "Trường Đại Học Công Nghệ Sài Gòn",
+      "alias": "dai-hoc-cong-nghe-sai-gon"
+    },
+    {
+      "id": 1329,
+      "code": "XDN",
+      "name": "Phân hiệu Đại học Xây dựng miền Trung tại Đà Nẵng",
+      "alias": "phan-hieu-dai-hoc-xay-dung-mien-trung-tai-da-nang"
+    },
+    {
+      "id": 104,
+      "code": "DBG",
+      "name": "Trường Đại học Nông Lâm Bắc Giang",
+      "alias": "dai-hoc-nong-lam-bac-giang"
+    },
+    {
+      "id": 431,
+      "code": "TTB",
+      "name": "Trường Đại Học Tây Bắc",
+      "alias": "dai-hoc-tay-bac"
+    },
+    {
+      "id": 456,
+      "code": "TDL",
+      "name": "Trường Đại Học Đà Lạt",
+      "alias": "dai-hoc-da-lat"
+    },
+    {
+      "id": 571,
+      "code": "DTP",
+      "name": "Phân Hiệu Đại Học Thái Nguyên Tại Lào Cai",
+      "alias": "phan-hieu-dai-hoc-thai-nguyen-tai-lao-cai"
+    },
+    {
+      "id": 549,
+      "code": "TQU",
+      "name": "Trường Đại học Tân Trào",
+      "alias": "dai-hoc-tan-trao"
+    },
+    {
+      "id": 583,
+      "code": "TKG",
+      "name": "Trường Đại học Kiên Giang",
+      "alias": "dai-hoc-kien-giang"
+    },
+    {
+      "id": 523,
+      "code": "DVD",
+      "name": "Trường Đại Học Văn Hóa, Thể Thao Và Du Lịch Thanh Hóa",
+      "alias": "dai-hoc-van-hoa-the-thao-va-du-lich-thanh-hoa"
+    },
+    {
+      "id": 1333,
+      "code": "DTG",
+      "name": "Phân hiệu Đại học Thái Nguyên tại Hà Giang",
+      "alias": "phan-hieu-dai-hoc-thai-nguyen-tai-ha-giang"
+    },
+    {
+      "id": 333,
+      "code": "DNB",
+      "name": "Trường Đại Học Hoa Lư",
+      "alias": "dai-hoc-hoa-lu"
+    },
+    {
+      "id": 581,
+      "code": "LBS",
+      "name": "Trường Đại học Nguyễn Huệ",
+      "alias": "dai-hoc-nguyen-hue"
+    },
+    {
+      "id": 260,
+      "code": "HVA",
+      "name": "Học Viện Âm Nhạc Huế",
+      "alias": "hoc-vien-am-nhac-hue"
+    },
+    {
+      "id": 261,
+      "code": "NVH",
+      "name": "Học Viện Âm Nhạc Quốc Gia Việt Nam",
+      "alias": "hoc-vien-am-nhac-quoc-gia-viet-nam"
+    },
+    {
+      "id": 271,
+      "code": "NVS",
+      "name": "Nhạc Viện TPHCM",
+      "alias": "nhac-vien-tphcm"
+    },
+    {
+      "id": 315,
+      "code": "DVX",
+      "name": "Trường Đại Học Công Nghệ Vạn Xuân",
+      "alias": "dai-hoc-cong-nghe-van-xuan"
+    },
+    {
+      "id": 335,
+      "code": "DHH",
+      "name": "Trường Đại Học Hà Hoa Tiên",
+      "alias": "dai-hoc-ha-hoa-tien"
+    },
+    {
+      "id": 372,
+      "code": "MTC",
+      "name": "Trường Đại Học Mỹ Thuật Công Nghiệp",
+      "alias": "dai-hoc-my-thuat-cong-nghiep"
+    },
+    {
+      "id": 373,
+      "code": "MTS",
+      "name": "Trường Đại Học Mỹ Thuật TPHCM",
+      "alias": "dai-hoc-my-thuat-tphcm"
+    },
+    {
+      "id": 374,
+      "code": "MTH",
+      "name": "Trường Đại Học Mỹ Thuật Việt Nam",
+      "alias": "dai-hoc-my-thuat-viet-nam"
+    },
+    {
+      "id": 576,
+      "code": "YHT",
+      "name": "Phân hiệu Đại học Y Hà Nội tại Thanh Hóa",
+      "alias": "phan-hieu-dai-hoc-y-ha-noi-tai-thanh-hoa"
+    },
+    {
+      "id": 404,
+      "code": "RMU",
+      "name": "Trường Đại Học Quốc Tế RMIT Việt Nam",
+      "alias": "dai-hoc-quoc-te-rmit-viet-nam"
+    },
+    {
+      "id": 406,
+      "code": "RHM",
+      "name": "Trường Đại Học Răng – Hàm – Mặt",
+      "alias": "dai-hoc-rang-ham-mat"
+    },
+    {
+      "id": 408,
+      "code": "SKD",
+      "name": "Trường Đại Học Sân Khấu Điện Ảnh Hà Nội",
+      "alias": "dai-hoc-san-khau-dien-anh-ha-noi"
+    },
+    {
+      "id": 1327,
+      "code": "CIV",
+      "name": "Học viện Công giáo Việt Nam",
+      "alias": "hoc-vien-cong-giao-viet-nam"
+    },
+    {
+      "id": 440,
+      "code": "ZNH",
+      "name": "Trường Đại học Văn hóa Nghệ thuật Quân đội",
+      "alias": "dai-hoc-van-hoa-nghe-thuat-quan-doi"
+    },
+    {
+      "id": 1322,
+      "code": "LCDF",
+      "name": "Học viện Thiết kế và Thời trang London Hà Nội",
+      "alias": "hoc-vien-thiet-ke-va-thoi-trang-london-ha-noi"
+    },
+    {
+      "id": 478,
+      "code": "DNV",
+      "name": "Trường Đại học Nội vụ Hà Nội",
+      "alias": "dai-hoc-noi-vu-ha-noi"
+    },
+    {
+      "id": 488,
+      "code": "VPH",
+      "name": "Trường Sĩ Quan Kĩ Thuật Quân Sự -  Hệ Quân sự - Đại Học Trần Đại Nghĩa",
+      "alias": "truong-si-quan-ki-thuat-quan-su-he-quan-su-dai-hoc-tran-dai-nghia"
+    },
+    {
+      "id": 493,
+      "code": "DSD",
+      "name": "Trường Đại Học Sân Khấu Điện Ảnh TPHCM",
+      "alias": "dai-hoc-san-khau-dien-anh-tphcm"
+    },
+    {
+      "id": 521,
+      "code": "DDA",
+      "name": "Trường Đại Học Công Nghệ Đông Á",
+      "alias": "dai-hoc-cong-nghe-dong-a"
+    },
+    {
+      "id": 535,
+      "code": "BUV",
+      "name": "Trường Đại Học Anh Quốc Việt Nam",
+      "alias": "dai-hoc-anh-quoc-viet-nam"
+    },
+    {
+      "id": 585,
+      "code": "BMU",
+      "name": "Trường Đại học Y Dược Buôn Ma Thuột",
+      "alias": "dai-hoc-y-duoc-buon-ma-thuot"
+    },
+    {
+      "id": 1311,
+      "code": "DDG",
+      "name": "Khoa Giáo dục thể chất Đà Nẵng",
+      "alias": "khoa-giao-duc-the-chat-da-nang"
+    },
+    {
+      "id": 1336,
+      "code": "CDD0209",
+      "name": "Trường Cao Đẳng Sài Gòn",
+      "alias": "truong-cao-dang-sai-gon"
+    },
+    {
+      "id": 1363,
+      "code": "CDT026",
+      "name": "Trường Cao đẳng Giao thông vận tải trung ương VI",
+      "alias": "truong-cao-dang-giao-thong-van-tai-trung-uong-vi"
+    },
+    {
+      "id": 1337,
+      "code": "CDD0229",
+      "name": "Trường Cao đẳng Bách khoa Nam Sài Gòn",
+      "alias": "truong-cao-dang-bach-khoa-nam-sai-gon"
+    },
+    {
+      "id": 1371,
+      "code": "CDD0410",
+      "name": "Trường Cao Đẳng Công Nghệ Ngoại Thương",
+      "alias": "truong-cao-dang-cong-nghe-ngoai-thuong"
+    },
+    {
+      "id": 30,
+      "code": "VKU",
+      "name": "Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn - Đại học Đà Nẵng",
+      "alias": "dai-hoc-cong-nghe-thong-tin-va-truyen-thong-viet-han-dai-hoc-da-nang"
+    },
+    {
+      "id": 1368,
+      "code": "CDT0218",
+      "name": "Trường Cao đẳng Thủ Thiêm – TP. Hồ Chí Minh",
+      "alias": "truong-cao-dang-thu-thiem-–-tp-ho-chi-minh"
+    },
+    {
+      "id": 1362,
+      "code": "CDD4102",
+      "name": "Trường Cao đẳng Y Dược Sài Gòn",
+      "alias": "truong-cao-dang-y-duoc-sai-gon"
+    },
+    {
+      "id": 1364,
+      "code": "CT0202",
+      "name": "Trường Cao đẳng Kỹ nghệ II",
+      "alias": "truong-cao-dang-ky-nghe-ii"
+    },
+    {
+      "id": 1365,
+      "code": "CDD0211",
+      "name": "Trường Cao đẳng Kỹ thuật Nguyễn Trường Tộ",
+      "alias": "truong-cao-dang-ky-thuat-nguyen-truong-to"
+    },
+    {
+      "id": 1366,
+      "code": "C0208",
+      "name": "Trường Cao đẳng An ninh mạng iSPACE",
+      "alias": "truong-cao-dang-an-ninh-mang-ispace"
+    },
+    {
+      "id": 1367,
+      "code": "CDD0201",
+      "name": "Trường Cao đẳng Nghề Thành phố Hồ Chí Minh",
+      "alias": "truong-cao-dang-nghe-thanh-pho-ho-chi-minh"
+    },
+    {
+      "id": 1373,
+      "code": "CDD4",
+      "name": "Trường Cao đẳng Quốc Tế Sài Gòn",
+      "alias": "truong-cao-dang-quoc-te-sai-gon"
+    },
+    {
+      "id": 1374,
+      "code": "CDD0216",
+      "name": "Trường Cao đẳng Sài Gòn Gia Định",
+      "alias": "truong-cao-dang-sai-gon-gia-dinh"
+    },
+    {
+      "id": 1375,
+      "code": "CDD0115",
+      "name": "Trường Cao đẳng Văn Lang Sài Gòn",
+      "alias": "truong-cao-dang-van-lang-sai-gon"
+    },
+    {
+      "id": 1376,
+      "code": "CHD",
+      "name": "Trường Cao đẳng Y Dược Hồng Đức",
+      "alias": "truong-cao-dang-y-duoc-hong-duc"
+    },
+    {
+      "id": 1377,
+      "code": "CBK1",
+      "name": "Trường Cao đẳng Y Khoa Phạm Ngọc Thạch",
+      "alias": "truong-cao-dang-y-khoa-pham-ngoc-thach"
+    },
+    {
+      "id": 1378,
+      "code": "CDD0225",
+      "name": "Trường Cao Đẳng Bình Minh Sài Gòn",
+      "alias": "truong-cao-dang-binh-minh-sai-gon"
+    },
+    {
+      "id": 1379,
+      "code": "CDD1909",
+      "name": "Trường Cao đẳng Y – Dược Cộng đồng",
+      "alias": "truong-cao-dang-y-–-duoc-cong-dong"
+    },
+    {
+      "id": 1380,
+      "code": "YT02",
+      "name": "Trường Cao đẳng Y tế Đặng Văn Ngữ",
+      "alias": "truong-cao-dang-y-te-dang-van-ngu"
+    },
+    {
+      "id": 1381,
+      "code": "CDD1904",
+      "name": "Trường Cao đẳng Dược Hà Nội",
+      "alias": "truong-cao-dang-duoc-ha-noi"
+    },
+    {
+      "id": 1383,
+      "code": "CDT0103",
+      "name": "Trường Cao đẳng Điện lực miền Bắc",
+      "alias": "truong-cao-dang-dien-luc-mien-bac"
+    },
+    {
+      "id": 1384,
+      "code": "CDT0113",
+      "name": "Trường Cao đẳng Giao thông vận tải Trung ương I",
+      "alias": "truong-cao-dang-giao-thong-van-tai-trung-uong-i"
+    },
+    {
+      "id": 1385,
+      "code": "CT0105",
+      "name": "Trường Cao đẳng nghề Cơ điện Hà Nội",
+      "alias": "truong-cao-dang-nghe-co-dien-ha-noi"
+    },
+    {
+      "id": 1386,
+      "code": "CDD0101",
+      "name": "Trường Cao đẳng nghề Công nghiệp Hà Nội",
+      "alias": "truong-cao-dang-nghe-cong-nghiep-ha-noi"
+    },
+    {
+      "id": 1388,
+      "code": "CDT0104",
+      "name": "Trường Cao đẳng nghề Kỹ thuật Công nghệ",
+      "alias": "truong-cao-dang-nghe-ky-thuat-cong-nghe"
+    },
+    {
+      "id": 1389,
+      "code": "CDT0110",
+      "name": "Trường Cao đẳng nghề Kỹ thuật Mỹ nghệ Việt Nam",
+      "alias": "truong-cao-dang-nghe-ky-thuat-my-nghe-viet-nam"
+    },
+    {
+      "id": 1390,
+      "code": "CDT0124",
+      "name": "Trường Cao đẳng Nghề Kỹ thuật và Nghiệp vụ Hà Nội",
+      "alias": "truong-cao-dang-nghe-ky-thuat-va-nghiep-vu-ha-noi"
+    },
+    {
+      "id": 1391,
+      "code": "CDT0112",
+      "name": "Trường Cao đẳng nghề Long Biên",
+      "alias": "truong-cao-dang-nghe-long-bien"
+    },
+    {
+      "id": 1392,
+      "code": "CDT0123",
+      "name": "Trường Cao đẳng nghề số 17 – Bộ Quốc phòng",
+      "alias": "truong-cao-dang-nghe-so-17-–-bo-quoc-phong"
+    },
+    {
+      "id": 1393,
+      "code": "CDD01151",
+      "name": "Trường Cao đẳng nghề Văn Lang Hà Nội",
+      "alias": "truong-cao-dang-nghe-van-lang-ha-noi"
+    },
+    {
+      "id": 1394,
+      "code": "CDT0302",
+      "name": "Trường Cao đẳng nghề Giao thông vận tải trung ương II",
+      "alias": "truong-cao-dang-nghe-giao-thong-van-tai-trung-uong-ii"
+    },
+    {
+      "id": 1395,
+      "code": "CDD4402",
+      "name": "Trường Cao đẳng nghề Công nghệ cao Đồng An",
+      "alias": "truong-cao-dang-nghe-cong-nghe-cao-dong-an"
+    },
+    {
+      "id": 1372,
+      "code": "CDD0234",
+      "name": "Trường Cao đẳng Kỹ Thuật - Du Lịch Sài Gòn ",
+      "alias": "truong-cao-dang-ky-thuat-du-lich-sai-gon"
+    },
+    {
+      "id": 244,
+      "code": "DQH",
+      "name": "Học Viện Kỹ Thuật Quân Sự - Hệ Dân sự",
+      "alias": "hoc-vien-ky-thuat-quan-su-he-dan-su"
+    },
+    {
+      "id": 237,
+      "code": "DNH",
+      "name": "Học Viện Khoa Học Quân Sự - Hệ Dân sự",
+      "alias": "hoc-vien-khoa-hoc-quan-su-he-dan-su"
+    },
+    {
+      "id": 253,
+      "code": "DYH",
+      "name": "Học Viện Quân Y - Hệ Dân sự",
+      "alias": "hoc-vien-quan-y-he-dan-su"
+    },
+    {
+      "id": 542,
+      "code": "PCH1",
+      "name": "Trường Đại Học Phòng Cháy Chữa Cháy (Hệ Dân sự Phía Bắc)",
+      "alias": "dai-hoc-phong-chay-chua-chay-he-dan-su-phia-bac"
+    },
+    {
+      "id": 543,
+      "code": "PCS1",
+      "name": "Trường Đại Học Phòng Cháy Chữa Cháy (Hệ Dân sự Phía Nam)",
+      "alias": "dai-hoc-phong-chay-chua-chay-he-dan-su-phia-nam"
+    },
+    {
+      "id": 111,
+      "code": "CPN",
+      "name": "Trường Cao Đẳng Phương Đông – Đà Nẵng",
+      "alias": "cao-dang-phuong-dong-da-nang"
+    },
+    {
+      "id": 68,
+      "code": "CKN",
+      "name": "Trường Cao Đẳng Việt Mỹ",
+      "alias": "cao-dang-kinh-te-ky-thuat-ha-noi"
+    },
+    {
+      "id": 4,
+      "code": "CBV",
+      "name": "Trường Cao Đẳng Bách Việt",
+      "alias": "cao-dang-bach-viet"
+    },
+    {
+      "id": 52,
+      "code": "D50",
+      "name": "Trường Cao Đẳng Cộng Đồng Đồng Tháp",
+      "alias": "cao-dang-cong-dong-dong-thap"
+    },
+    {
+      "id": 140,
+      "code": "C45",
+      "name": "Trường Cao Đẳng Sư Phạm Ninh Thuận",
+      "alias": "cao-dang-su-pham-ninh-thuan"
+    },
+    {
+      "id": 21,
+      "code": "CCP",
+      "name": "Trường Cao Đẳng Công Thương Miền Trung",
+      "alias": "cao-dang-cong-nghiep-tuy-hoa"
+    },
+    {
+      "id": 116,
+      "code": "C43",
+      "name": "Trường Cao Đẳng Bình Phước",
+      "alias": "cao-dang-su-pham-binh-phuoc"
+    },
+    {
+      "id": 118,
+      "code": "C11",
+      "name": "Trường Cao Đẳng Cộng Đồng Bắc Kạn",
+      "alias": "cao-dang-cong-dong-bac-kan"
+    },
+    {
+      "id": 37,
+      "code": "CDS",
+      "name": "Trường Cao Đẳng Công Nghệ và Quản Trị Sonadezi",
+      "alias": "cao-dang-cong-nghe-va-quan-tri-sonadezi"
+    },
+    {
+      "id": 110,
+      "code": "CPS",
+      "name": "Trường Cao Đẳng Phát Thanh Truyền Hình II",
+      "alias": "cao-dang-phat-thanh-truyen-hinh-ii"
+    },
+    {
+      "id": 46,
+      "code": "D03",
+      "name": "Trường Cao Đẳng Cộng Đồng Hải Phòng",
+      "alias": "cao-dang-cong-dong-hai-phong"
+    },
+    {
+      "id": 33,
+      "code": "CCO",
+      "name": "Trường Cao Đẳng Công Nghệ Thủ Đức",
+      "alias": "cao-dang-cong-nghe-thu-duc"
+    },
+    {
+      "id": 65,
+      "code": "CDT0407",
+      "name": "Trường Cao Đẳng Kinh Tế – Kế Hoạch Đà Nẵng",
+      "alias": "cao-dang-kinh-te-ke-hoach-da-nang"
+    },
+    {
+      "id": 50,
+      "code": "CST",
+      "name": "Trường Cao Đẳng Cộng Đồng Sóc Trăng",
+      "alias": "cao-dang-cong-dong-soc-trang"
+    },
+    {
+      "id": 40,
+      "code": "C55",
+      "name": "Trường Cao Đẳng Cần Thơ",
+      "alias": "cao-dang-can-tho"
+    },
+    {
+      "id": 101,
+      "code": "CNT",
+      "name": "Trường Cao Đẳng Nghệ Thuật Hà Nội",
+      "alias": "cao-dang-nghe-thuat-ha-noi"
+    },
+    {
+      "id": 144,
+      "code": "C14",
+      "name": "Trường Cao Đẳng Sơn La",
+      "alias": "cao-dang-son-la"
+    },
+    {
+      "id": 18,
+      "code": "CCB",
+      "name": "Trường Cao Đẳng Công Nghiệp Thái Nguyên",
+      "alias": "cao-dang-cong-nghiep-thai-nguyen"
+    },
+    {
+      "id": 62,
+      "code": "CGT",
+      "name": "Trường Cao Đẳng Giao Thông Vận Tải TPHCM",
+      "alias": "cao-dang-giao-thong-van-tai-tphcm"
+    },
+    {
+      "id": 9,
+      "code": "CCC",
+      "name": "Trường Cao Đẳng Công Nghiệp Cẩm Phả",
+      "alias": "cao-dang-cong-nghiep-cam-pha"
+    },
+    {
+      "id": 11,
+      "code": "CCH",
+      "name": "Trường Cao Đẳng Công Nghiệp Huế",
+      "alias": "cao-dang-cong-nghiep-hue"
+    },
+    {
+      "id": 142,
+      "code": "C32",
+      "name": "Trường Cao Đẳng Sư Phạm Quảng Trị",
+      "alias": "cao-dang-su-pham-quang-tri"
+    },
+    {
+      "id": 73,
+      "code": "CKV",
+      "name": "Trường Cao Đẳng Kinh Tế – Tài Chính Vĩnh Long",
+      "alias": "cao-dang-kinh-te-tai-chinh-vinh-long"
+    },
+    {
+      "id": 137,
+      "code": "C29",
+      "name": "Trường Cao Đẳng Sư Phạm Nghệ An",
+      "alias": "cao-dang-su-pham-nghe-an"
+    },
+    {
+      "id": 136,
+      "code": "C25",
+      "name": "Trường Cao Đẳng Sư Phạm Nam Định",
+      "alias": "cao-dang-su-pham-nam-dinh"
+    },
+    {
+      "id": 3,
+      "code": "CBT",
+      "name": "Trường Cao Đẳng Công Nghệ và Thương Mại Hà Nội",
+      "alias": "cao-dang-cong-nghe-va-thuong-mai-ha-noi"
+    },
+    {
+      "id": 121,
+      "code": "C61",
+      "name": "Trường Cao Đẳng Sư Phạm Cà Mau",
+      "alias": "cao-dang-su-pham-ca-mau"
+    },
+    {
+      "id": 80,
+      "code": "CPP",
+      "name": "Trường Cao Đẳng Kinh Tế Kỹ Thuật Phú Thọ",
+      "alias": "cao-dang-kinh-te-ky-thuat-phu-tho"
+    },
+    {
+      "id": 5,
+      "code": "CBC",
+      "name": "Trường Cao Đẳng Bán Công Công Nghệ và Quản Trị Doanh Nghiệp",
+      "alias": "cao-dang-ban-cong-cong-nghe-va-quan-tri-doanh-nghiep"
+    },
+    {
+      "id": 49,
+      "code": "CLC",
+      "name": "Trường Cao Đẳng Cộng Đồng Lai Châu",
+      "alias": "cao-dang-cong-dong-lai-chau"
+    },
+    {
+      "id": 60,
+      "code": "CGD",
+      "name": "Trường Cao Đẳng Giao Thông Vận Tải II",
+      "alias": "cao-dang-giao-thong-van-tai-ii"
+    },
+    {
+      "id": 6,
+      "code": "C56",
+      "name": "Trường Cao Đẳng Bến Tre",
+      "alias": "cao-dang-ben-tre"
+    },
+    {
+      "id": 94,
+      "code": "CKP",
+      "name": "Trường Cao Đẳng Lý Tự Trọng TPHCM",
+      "alias": "cao-dang-ky-thuat-ly-tu-trong-tphcm"
+    },
+    {
+      "id": 513,
+      "code": "YSL",
+      "name": "Trường Cao Đẳng Y Tế Sơn La",
+      "alias": "cao-dang-y-te-son-la"
+    },
+    {
+      "id": 514,
+      "code": "CNY",
+      "name": "Trường Cao Đẳng Y Tế Ninh Bình",
+      "alias": "cao-dang-y-te-ninh-binh"
+    },
+    {
+      "id": 515,
+      "code": "CYM",
+      "name": "Trường Cao Đẳng Y Tế Hà Đông",
+      "alias": "cao-dang-y-te-ha-dong"
+    },
+    {
+      "id": 516,
+      "code": "CDY",
+      "name": "Trường Cao Đẳng Y Tế Điện Biên",
+      "alias": "cao-dang-y-te-dien-bien"
+    },
+    {
+      "id": 517,
+      "code": "CMD",
+      "name": "Trường Cao Đẳng Thương Mại Và Du Lịch Hà Nội",
+      "alias": "cao-dang-thuong-mai-va-du-lich-ha-noi"
+    },
+    {
+      "id": 534,
+      "code": "CDC",
+      "name": "Trường Cao đẳng Công Nghệ Thông Tin TPHCM",
+      "alias": "cao-dang-cong-nghe-thong-tin-tphcm"
+    },
+    {
+      "id": 538,
+      "code": "COT",
+      "name": "Trường Cao Đẳng Công Nghệ Và Kỹ Thuật Ô Tô",
+      "alias": "cao-dang-cong-nghe-va-ky-thuat-o-to"
+    },
+    {
+      "id": 551,
+      "code": "TCU",
+      "name": "Trường Sĩ Quan Thông Tin - Hệ Dân Sự - Đại Học Thông Tin Liên Lạc",
+      "alias": "truong-si-quan-thong-tin-he-dan-su-dai-hoc-thong-tin-lien-lac"
+    },
+    {
+      "id": 561,
+      "code": "CBM",
+      "name": "Trường Cao Đẳng Y Tế Bạch Mai",
+      "alias": "cao-dang-y-te-bach-mai"
+    },
+    {
+      "id": 567,
+      "code": "CSG",
+      "name": "Trường Cao Đẳng Đại Việt Sài Gòn",
+      "alias": "cao-dang-dai-viet-sai-gon"
+    },
+    {
+      "id": 152,
+      "code": "CM2",
+      "name": "Trường Cao Đẳng Sư Phạm TW Nha Trang",
+      "alias": "cao-dang-su-pham-tw-nha-trang"
+    },
+    {
+      "id": 153,
+      "code": "C46",
+      "name": "Trường Cao Đẳng Sư Phạm Tây Ninh",
+      "alias": "cao-dang-su-pham-tay-ninh"
+    },
+    {
+      "id": 154,
+      "code": "C57",
+      "name": "Trường Cao Đẳng Sư Phạm Vĩnh Long",
+      "alias": "cao-dang-su-pham-vinh-long"
+    },
+    {
+      "id": 157,
+      "code": "C62",
+      "name": "Trường Cao Đẳng Sư Phạm Điện Biên",
+      "alias": "cao-dang-su-pham-dien-bien"
+    },
+    {
+      "id": 159,
+      "code": "C40",
+      "name": "Trường Cao Đẳng Sư Phạm Đăk Lăk",
+      "alias": "cao-dang-su-pham-dak-lak"
+    },
+    {
+      "id": 161,
+      "code": "CSB",
+      "name": "Trường Cao Đẳng Kinh Tế, Kỹ Thuật Và Thủy Sản",
+      "alias": "cao-dang-thuy-san"
+    },
+    {
+      "id": 162,
+      "code": "CMS",
+      "name": "Trường Cao Đẳng Thương Mại",
+      "alias": "cao-dang-thuong-mai"
+    },
+    {
+      "id": 165,
+      "code": "CTE",
+      "name": "Trường Cao Đẳng Thống Kê",
+      "alias": "cao-dang-thong-ke"
+    },
+    {
+      "id": 167,
+      "code": "CDT0131",
+      "name": "Trường Cao Đẳng Truyền Hình",
+      "alias": "cao-dang-truyen-hinh"
+    },
+    {
+      "id": 175,
+      "code": "CDV",
+      "name": "Trường Cao Đẳng Viễn Đông",
+      "alias": "cao-dang-vien-dong"
+    },
+    {
+      "id": 176,
+      "code": "CVY",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật Du Lịch Yên Bái",
+      "alias": "cao-dang-van-hoa-nghe-thuat-du-lich-yen-bai"
+    },
+    {
+      "id": 177,
+      "code": "CVV",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật Nghệ An",
+      "alias": "cao-dang-van-hoa-nghe-thuat-nghe-an"
+    },
+    {
+      "id": 179,
+      "code": "CNB",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật Thái Bình",
+      "alias": "cao-dang-van-hoa-nghe-thuat-thai-binh"
+    },
+    {
+      "id": 180,
+      "code": "CVN",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật TPHCM",
+      "alias": "cao-dang-van-hoa-nghe-thuat-tphcm"
+    },
+    {
+      "id": 181,
+      "code": "CVB",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật Tây Bắc",
+      "alias": "cao-dang-van-hoa-nghe-thuat-tay-bac"
+    },
+    {
+      "id": 182,
+      "code": "CNV",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật Việt Bắc",
+      "alias": "cao-dang-van-hoa-nghe-thuat-viet-bac"
+    },
+    {
+      "id": 185,
+      "code": "CVS",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật và Du Lịch Sài Gòn",
+      "alias": "cao-dang-van-hoa-nghe-thuat-va-du-lich-sai-gon"
+    },
+    {
+      "id": 186,
+      "code": "CVL",
+      "name": "Trường Cao Đẳng Văn Hóa Nghệ Thuật Đăk Lăk",
+      "alias": "cao-dang-van-hoa-nghe-thuat-dak-lak"
+    },
+    {
+      "id": 187,
+      "code": "CDT",
+      "name": "Trường Cao Đẳng Xây Dựng Công Trình Đô Thị",
+      "alias": "cao-dang-xay-dung-cong-trinh-do-thi"
+    },
+    {
+      "id": 190,
+      "code": "CXH",
+      "name": "Trường Cao Đẳng Xây Dựng Số 1",
+      "alias": "cao-dang-xay-dung-so-1"
+    },
+    {
+      "id": 191,
+      "code": "CXS",
+      "name": "Trường Cao Đẳng Xây Dựng TPHCM",
+      "alias": "cao-dang-xay-dung-so-2"
+    },
+    {
+      "id": 193,
+      "code": "CBY",
+      "name": "Trường Cao Đẳng Y Tế Bình Dương",
+      "alias": "cao-dang-y-te-binh-duong"
+    },
+    {
+      "id": 194,
+      "code": "CYX",
+      "name": "Trường Cao Đẳng Bình Thuận",
+      "alias": "cao-dang-y-te-binh-thuan"
+    },
+    {
+      "id": 195,
+      "code": "CYR",
+      "name": "Trường Cao Đẳng Y Tế Bình Định",
+      "alias": "cao-dang-y-te-binh-dinh"
+    },
+    {
+      "id": 196,
+      "code": "CYB",
+      "name": "Trường Cao Đẳng Y Tế Bạc Liêu",
+      "alias": "cao-dang-y-te-bac-lieu"
+    },
+    {
+      "id": 197,
+      "code": "CMY",
+      "name": "Trường Cao Đẳng Y Tế Cà Mau",
+      "alias": "cao-dang-y-te-ca-mau"
+    },
+    {
+      "id": 198,
+      "code": "CYC",
+      "name": "Trường Cao Đẳng Y Tế Cần Thơ",
+      "alias": "cao-dang-y-te-can-tho"
+    },
+    {
+      "id": 199,
+      "code": "CYY",
+      "name": "Trường Cao Đẳng Y Tế Huế",
+      "alias": "cao-dang-y-te-hue"
+    },
+    {
+      "id": 200,
+      "code": "CYH",
+      "name": "Trường Cao Đẳng Y Tế Hà Nam",
+      "alias": "cao-dang-y-te-ha-nam"
+    },
+    {
+      "id": 201,
+      "code": "CYZ",
+      "name": "Trường Cao Đẳng Y Tế Hà Nội",
+      "alias": "cao-dang-y-te-ha-noi"
+    },
+    {
+      "id": 202,
+      "code": "CYN",
+      "name": "Trường Cao Đẳng Y Tế Hà Tĩnh",
+      "alias": "cao-dang-y-te-ha-tinh"
+    },
+    {
+      "id": 203,
+      "code": "CYF",
+      "name": "Trường Cao Đẳng Y Tế Hải Phòng",
+      "alias": "cao-dang-y-te-hai-phong"
+    },
+    {
+      "id": 204,
+      "code": "CYK",
+      "name": "Trường Cao Đẳng Y Tế Khánh Hòa",
+      "alias": "cao-dang-y-te-khanh-hoa"
+    },
+    {
+      "id": 205,
+      "code": "CYG",
+      "name": "Trường Cao Đẳng Y Tế Kiên Giang",
+      "alias": "cao-dang-y-te-kien-giang"
+    },
+    {
+      "id": 206,
+      "code": "CYL",
+      "name": "Trường Cao Đẳng Y Tế Lạng Sơn",
+      "alias": "cao-dang-y-te-lang-son"
+    },
+    {
+      "id": 207,
+      "code": "CYA",
+      "name": "Trường Cao Đẳng Y Tế Đồng Tháp",
+      "alias": "cao-dang-y-te-dong-thap"
+    },
+    {
+      "id": 208,
+      "code": "CYP",
+      "name": "Trường Cao Đẳng Y Tế Phú Thọ",
+      "alias": "cao-dang-y-te-phu-tho"
+    },
+    {
+      "id": 464,
+      "code": "HFH",
+      "name": "Học Viện Hậu Cần - Hệ Dân sự",
+      "alias": "hoc-vien-hau-can-he-dan-su"
+    },
+    {
+      "id": 209,
+      "code": "CYU",
+      "name": "Trường Cao Đẳng Y Tế Quảng Nam",
+      "alias": "cao-dang-y-te-quang-nam"
+    },
+    {
+      "id": 210,
+      "code": "CYQ",
+      "name": "Trường Cao Đẳng Y Tế Quảng Ninh",
+      "alias": "cao-dang-y-te-quang-ninh"
+    },
+    {
+      "id": 466,
+      "code": "CCE",
+      "name": "Trường Cao Đẳng Kỹ Thuật Công Nghiệp",
+      "alias": "cao-dang-ky-thuat-cong-nghiep"
+    },
+    {
+      "id": 211,
+      "code": "CYT",
+      "name": "Trường Cao Đẳng Y Tế Thanh Hóa",
+      "alias": "cao-dang-y-te-thanh-hoa"
+    },
+    {
+      "id": 212,
+      "code": "CYE",
+      "name": "Trường Cao Đẳng Y Tế Thái Bình",
+      "alias": "cao-dang-y-te-thai-binh"
+    },
+    {
+      "id": 213,
+      "code": "CYI",
+      "name": "Trường Cao Đẳng Y Tế Thái Nguyên",
+      "alias": "cao-dang-y-te-thai-nguyen"
+    },
+    {
+      "id": 214,
+      "code": "CYV",
+      "name": "Trường Cao Đẳng Y Tế Tiền Giang",
+      "alias": "cao-dang-y-te-tien-giang"
+    },
+    {
+      "id": 215,
+      "code": "YTV",
+      "name": "Trường Cao Đẳng Y Tế Trà Vinh",
+      "alias": "cao-dang-y-te-tra-vinh"
+    },
+    {
+      "id": 216,
+      "code": "CYD",
+      "name": "Trường Cao Đẳng Y Tế Đồng Nai",
+      "alias": "cao-dang-y-te-dong-nai"
+    },
+    {
+      "id": 217,
+      "code": "CLD",
+      "name": "Trường Cao Đẳng Điện Lực Miền Trung",
+      "alias": "cao-dang-dien-luc-mien-trung"
+    },
+    {
+      "id": 218,
+      "code": "CDT0211",
+      "name": "Trường Cao Đẳng Điện Lực TPHCM",
+      "alias": "cao-dang-dien-luc-tphcm"
+    },
+    {
+      "id": 219,
+      "code": "CLH",
+      "name": "Trường Cao Đẳng Điện Tử - Điện Lạnh Hà Nội",
+      "alias": "cao-dang-dien-tu-dien-lanh-ha-noi"
+    },
+    {
+      "id": 220,
+      "code": "CEO",
+      "name": "Trường Cao Đẳng Đại Việt",
+      "alias": "cao-dang-dai-viet"
+    },
+    {
+      "id": 483,
+      "code": "CCY",
+      "name": "Trường Cao Đẳng Công Nghiệp Hưng Yên",
+      "alias": "cao-dang-cong-nghiep-hung-yen"
+    },
+    {
+      "id": 489,
+      "code": "CLA",
+      "name": "Trường Cao Đẳng Cộng Đồng Lào Cai",
+      "alias": "cao-dang-cong-dong-lao-cai"
+    },
+    {
+      "id": 496,
+      "code": "CBL",
+      "name": "Trường Cao Đẳng Công Nghệ Và Kinh Tế Bảo Lộc",
+      "alias": "cao-dang-cong-nghe-va-kinh-te-bao-loc"
+    },
+    {
+      "id": 498,
+      "code": "QPH",
+      "name": "Trường Cao Đẳng Công Nghiệp Quốc Phòng",
+      "alias": "cao-dang-cong-nghiep-quoc-phong"
+    },
+    {
+      "id": 508,
+      "code": "CNN",
+      "name": "Trường Cao Đẳng Nông Nghiệp Nam Bộ",
+      "alias": "cao-dang-nong-nghiep-nam-bo"
+    },
+    {
+      "id": 509,
+      "code": "CHK",
+      "name": "Trường Cao Đẳng Công Nghệ Và Kinh Tế Hà Nội",
+      "alias": "cao-dang-cong-nghe-va-kinh-te-ha-noi"
+    },
+    {
+      "id": 511,
+      "code": "CNA",
+      "name": "Trường Cao Đẳng Hoan Châu",
+      "alias": "cao-dang-hoan-chau"
+    },
+    {
+      "id": 135,
+      "code": "C10",
+      "name": "Trường Cao Đẳng Sư Phạm Lạng Sơn",
+      "alias": "cao-dang-su-pham-lang-son"
+    },
+    {
+      "id": 102,
+      "code": "CNC",
+      "name": "Trường Cao Đẳng Ngoại Ngữ – Công Nghệ Việt Nhật",
+      "alias": "cao-dang-ngoai-ngu-cong-nghe-viet-nhat"
+    },
+    {
+      "id": 24,
+      "code": "CCX",
+      "name": "Trường Cao Đẳng Công Nghiệp và Xây Dựng",
+      "alias": "cao-dang-cong-nghiep-va-xay-dung"
+    },
+    {
+      "id": 57,
+      "code": "CYS",
+      "name": "Trường Cao Đẳng Dược Trung Ương",
+      "alias": "cao-dang-duoc-trung-uong"
+    },
+    {
+      "id": 119,
+      "code": "C19",
+      "name": "Trường Cao Đẳng Sư Phạm Bắc Ninh",
+      "alias": "cao-dang-su-pham-bac-ninh"
+    },
+    {
+      "id": 10,
+      "code": "CCS",
+      "name": "Trường Cao Đẳng Công Nghệ TPHCM",
+      "alias": "cao-dang-kinh-te-ky-thuat-vinatex-tphcm"
+    },
+    {
+      "id": 43,
+      "code": "D61",
+      "name": "Trường Cao Đẳng Cộng Đồng Cà Mau",
+      "alias": "cao-dang-cong-dong-ca-mau"
+    },
+    {
+      "id": 106,
+      "code": "CEN",
+      "name": "Trường Cao Đẳng Cơ Điện Và Nông Nghiệp Nam Bộ",
+      "alias": "cao-dang-co-dien-va-nong-nghiep-nam-bo"
+    },
+    {
+      "id": 53,
+      "code": "CDH",
+      "name": "Trường Cao Đẳng Du Lịch Hà Nội",
+      "alias": "cao-dang-du-lich-ha-noi"
+    },
+    {
+      "id": 133,
+      "code": "C49",
+      "name": "Trường Cao Đẳng Sư Phạm Long An",
+      "alias": "cao-dang-su-pham-long-an"
+    },
+    {
+      "id": 147,
+      "code": "C33",
+      "name": "Trường Cao Đẳng Sư Phạm Thừa Thiên Huế",
+      "alias": "cao-dang-su-pham-thua-thien-hue"
+    },
+    {
+      "id": 86,
+      "code": "CET",
+      "name": "Trường Cao Đẳng Kinh Tế-Công Nghệ TPHCM",
+      "alias": "cao-dang-kinh-te-cong-nghe-tphcm"
+    },
+    {
+      "id": 148,
+      "code": "CM1",
+      "name": "Trường Cao Đẳng Sư Phạm Trung Ương",
+      "alias": "cao-dang-su-pham-trung-uong"
+    },
+    {
+      "id": 100,
+      "code": "CDN",
+      "name": "Trường Cao Đẳng Mỹ Thuật Trang Trí Đồng Nai",
+      "alias": "cao-dang-my-thuat-trang-tri-dong-nai"
+    },
+    {
+      "id": 1,
+      "code": "CBK",
+      "name": "Trường Cao Đẳng Bách Khoa Hưng Yên",
+      "alias": "cao-dang-bach-khoa-hung-yen"
+    },
+    {
+      "id": 19,
+      "code": "CTP",
+      "name": "Trường Cao Đẳng Công Nghiệp Thực Phẩm",
+      "alias": "cao-dang-cong-nghiep-thuc-pham"
+    },
+    {
+      "id": 89,
+      "code": "CKC",
+      "name": "Trường Cao Đẳng Kỹ Thuật Cao Thắng",
+      "alias": "cao-dang-ky-thuat-cao-thang"
+    },
+    {
+      "id": 14,
+      "code": "CCI",
+      "name": "Trường Cao Đẳng Công Nghiệp In",
+      "alias": "cao-dang-cong-nghiep-in"
+    },
+    {
+      "id": 69,
+      "code": "CKQ",
+      "name": "Trường Cao Đẳng Kinh Tế – Kỹ Thuật Quảng Nam",
+      "alias": "cao-dang-kinh-te-ky-thuat-quang-nam"
+    },
+    {
+      "id": 38,
+      "code": "CES",
+      "name": "Trường Cao Đẳng Công Thương TPHCM",
+      "alias": "cao-dang-cong-thuong-tphcm"
+    },
+    {
+      "id": 74,
+      "code": "CCK",
+      "name": "Trường Cao Đẳng Kinh Tế Công Nghiệp Hà Nội",
+      "alias": "cao-dang-kinh-te-cong-nghiep-ha-noi"
+    },
+    {
+      "id": 117,
+      "code": "C37",
+      "name": "Trường Cao Đẳng Bình Định",
+      "alias": "cao-dang-binh-dinh"
+    },
+    {
+      "id": 77,
+      "code": "CKM",
+      "name": "Trường Cao Đẳng Miền Nam",
+      "alias": "cao-dang-kinh-te-ky-thuat-mien-nam"
+    },
+    {
+      "id": 123,
+      "code": "C23",
+      "name": "Trường Cao Đẳng Sư Phạm Hòa Bình",
+      "alias": "cao-dang-su-pham-hoa-binh"
+    },
+    {
+      "id": 120,
+      "code": "C06",
+      "name": "Trường Cao Đẳng Sư Phạm Cao Bằng",
+      "alias": "cao-dang-su-pham-cao-bang"
+    },
+    {
+      "id": 23,
+      "code": "CCV",
+      "name": "Trường Cao Đẳng Công Nghiệp Việt Đức",
+      "alias": "cao-dang-cong-nghiep-viet-duc"
+    },
+    {
+      "id": 71,
+      "code": "CTH",
+      "name": "Trường Cao Đẳng Kinh Tế – Kỹ Thuật Thương Mại",
+      "alias": "cao-dang-kinh-te-ky-thuat-thuong-mai"
+    },
+    {
+      "id": 82,
+      "code": "CDB",
+      "name": "Trường Cao Đẳng Kinh Tế Kỹ Thuật Điện Biên",
+      "alias": "cao-dang-kinh-te-ky-thuat-dien-bien"
+    },
+    {
+      "id": 2,
+      "code": "CKB",
+      "name": "Trường Cao Đẳng Bách Khoa Đà Nẵng",
+      "alias": "cao-dang-bach-khoa-da-nang"
+    },
+    {
+      "id": 105,
+      "code": "CDP",
+      "name": "Trường Cao Đẳng Nông Lâm Đông Bắc",
+      "alias": "cao-dang-nong-lam-dong-bac"
+    },
+    {
+      "id": 99,
+      "code": "CMH",
+      "name": "Trường Cao Đẳng Múa Việt Nam",
+      "alias": "cao-dang-mua-viet-nam"
+    },
+    {
+      "id": 128,
+      "code": "C22",
+      "name": "Trường Cao Đẳng Sư Phạm Hưng Yên",
+      "alias": "cao-dang-su-pham-hung-yen"
+    },
+    {
+      "id": 15,
+      "code": "CND",
+      "name": "Trường Cao Đẳng Công Nghiệp Nam Định",
+      "alias": "cao-dang-cong-nghiep-nam-dinh"
+    },
+    {
+      "id": 44,
+      "code": "CHN",
+      "name": "Trường Cao Đẳng Cộng Đồng Hà Nội",
+      "alias": "cao-dang-cong-dong-ha-noi"
+    },
+    {
+      "id": 47,
+      "code": "D64",
+      "name": "Trường Cao Đẳng Cộng Đồng Hậu Giang",
+      "alias": "cao-dang-cong-dong-hau-giang"
+    },
+    {
+      "id": 83,
+      "code": "CEP",
+      "name": "Trường Cao Đẳng Kinh Tế TPHCM",
+      "alias": "cao-dang-kinh-te-tphcm"
+    },
+    {
+      "id": 67,
+      "code": "CEC",
+      "name": "Trường Cao Đẳng Kinh Tế – Kỹ Thuật Cần Thơ",
+      "alias": "cao-dang-kinh-te-ky-thuat-can-tho"
+    },
+    {
+      "id": 72,
+      "code": "CKT",
+      "name": "Trường Cao Đẳng Kinh Tế – Tài Chính Thái Nguyên",
+      "alias": "cao-dang-kinh-te-tai-chinh-thai-nguyen"
+    },
+    {
+      "id": 79,
+      "code": "CPL",
+      "name": "Trường Cao Đẳng Kinh Tế Kỹ Thuật TP HCM",
+      "alias": "cao-dang-kinh-te-ky-thuat-tp-hcm"
+    },
+    {
+      "id": 130,
+      "code": "C54",
+      "name": "Trường Cao Đẳng Sư Phạm Kiên Giang",
+      "alias": "cao-dang-su-pham-kien-giang"
+    },
+    {
+      "id": 51,
+      "code": "D57",
+      "name": "Trường Cao Đẳng Vĩnh Long",
+      "alias": "cao-dang-cong-dong-vinh-long"
+    },
+    {
+      "id": 59,
+      "code": "CGS",
+      "name": "Trường Cao Đẳng Giao Thông Vận Tải 3",
+      "alias": "cao-dang-giao-thong-van-tai-3"
+    },
+    {
+      "id": 8,
+      "code": "CSC",
+      "name": "Trường Cao Đẳng Công Nghiệp Cao Su",
+      "alias": "cao-dang-cong-nghiep-cao-su"
+    },
+    {
+      "id": 45,
+      "code": "D20",
+      "name": "Trường Cao Đẳng Cộng Đồng Hà Tây",
+      "alias": "cao-dang-cong-dong-ha-tay"
+    },
+    {
+      "id": 36,
+      "code": "CXD",
+      "name": "Trường Cao Đẳng Công Nghệ và Kinh Tế Công Nghiệp",
+      "alias": "cao-dang-cong-nghe-va-kinh-te-cong-nghiep"
+    },
+    {
+      "id": 84,
+      "code": "CDT0209",
+      "name": "Trường Cao Đẳng Kinh Tế Đối Ngoại",
+      "alias": "cao-dang-kinh-te-doi-ngoai"
+    },
+    {
+      "id": 28,
+      "code": "CNH",
+      "name": "Trường Cao Đẳng Công Nghệ Hà Nội",
+      "alias": "cao-dang-cong-nghe-ha-noi"
+    },
+    {
+      "id": 145,
+      "code": "C26",
+      "name": "Trường Cao Đẳng Sư Phạm Thái Bình",
+      "alias": "cao-dang-su-pham-thai-binh"
+    },
+    {
+      "id": 143,
+      "code": "C59",
+      "name": "Trường Cao Đẳng Sư Phạm Sóc Trăng",
+      "alias": "cao-dang-su-pham-soc-trang"
+    },
+    {
+      "id": 149,
+      "code": "CM3",
+      "name": "Trường Cao Đẳng Sư Phạm Trung Ương TPHCM",
+      "alias": "cao-dang-su-pham-trung-uong-tphcm"
+    }
+  ],
+  "msg": ""
+}
